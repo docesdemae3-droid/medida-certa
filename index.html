@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medida Certa</title>
+<meta name="theme-color" content="#522414">
+<meta name="description" content="Medida Certa, por Doces de Mãe · Telma Cristina: massa, recheio, cobertura e calda em gramas para cada diâmetro de bolo.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Medida Certa">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="abertura-828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="abertura-750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="abertura-1320x2868.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm, a working kitchen tool
+   IDEA a confeitaria order ticket: pick the cake, the pan, everything comes out portioned
+   PICTURE the cake in side view at real scale, discs of massa, layers of recheio, cobertura around it
+   COLOUR warm white ground, chocolate-brown band dominant, caramel support, dark brown ink
+   TYPE Fredoka 600 display + Nunito text
+   BRAND Doces de Mãe: brown and caramel
+   LAYOUT laptop: controls left, cake + results right; phone: title, cake, controls, results */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a120e);--ink:light-dark(#3b2216,#f5ebe2);--mut:light-dark(#7a5c4a,#c9ae98);--berry:#522414;--acc:light-dark(#522414,#e6b170);--car:#c8873a;--berry2:light-dark(#f6e9da,#33221a);--sponge:#ebbd7a;--sponge2:#c8873a;--choc:#4a2618;--cream:light-dark(#fdf3e6,#f1dcc2);--line:light-dark(#ead9c6,#4a3326);--card:light-dark(#fff,#241912);--warn:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0}
+.top{background:#fdf9f6;color:#522414;padding:18px max(4vw,16px) 18px}
+.tabbar{background:#522414;padding:8px max(4vw,16px) 0;border-top:4px solid var(--car)}
+.brand{display:flex;gap:clamp(14px,3vw,28px);align-items:center;flex-wrap:wrap}
+.logo{flex:none;width:clamp(110px,14vw,150px);aspect-ratio:360/322}
+.logo img{width:100%;height:100%;display:block}
+.by{font-weight:700;color:#9a6a3e;margin:8px 0 0;font-size:14px;display:flex;align-items:center;gap:8px}.by img{width:34px;height:34px;border-radius:50%;border:2px solid var(--car);object-fit:cover}
+.tag2{font:500 clamp(18px,2.2vw,23px)/1.2 Fredoka,sans-serif;margin:6px 0 0;color:#b06f2c}
+.top h1{font-size:clamp(34px,5vw,52px);color:#522414}
+.intro{margin:0;max-width:46ch;color:#6b4a36;flex:1 1 260px;align-self:center}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{background:transparent;color:#fff;border:0;border-radius:12px 12px 0 0;padding:10px 18px;font:700 16px Nunito,sans-serif;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px max(4vw,16px) 48px}
+.grid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:26px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.ctrl .panel+.panel{margin-top:14px}
+.panel h2{font-size:20px;margin-bottom:10px;color:var(--acc)}
+.pick{background:var(--berry2);border-color:transparent}
+label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input,select,textarea{font:16px Nunito,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;width:100%;min-height:44px}
+textarea{line-height:1.5}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--car) 60%,transparent);outline-offset:1px}
+.row{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
+.row>*{flex:1 1 90px}
+.seg{display:flex;flex-wrap:wrap;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{flex:1 1 auto;border:0;background:transparent;color:var(--ink);font:700 14px Nunito,sans-serif;min-height:42px;padding:0 10px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--berry);color:#fff}
+:root[data-theme=dark] .seg button[aria-pressed=true],:root[data-theme=dark] .btn:not(.alt):not(.del){background:var(--car);color:#2a170d}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button[aria-pressed=true],:root:not([data-theme=light]) .btn:not(.alt):not(.del){background:var(--car);color:#2a170d}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;min-width:48px;min-height:40px;padding:0 12px;font:700 15px Nunito,sans-serif;cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--sponge);border-color:var(--sponge2);color:#3a1d16}
+.btn{border:0;background:var(--berry);color:#fff;border-radius:12px;padding:10px 16px;font:800 15px Nunito,sans-serif;cursor:pointer;min-height:44px}
+.btn.alt{background:var(--berry2);color:var(--acc)}
+.btn.sm{padding:6px 12px;min-height:38px;font-size:14px}
+.btn.del{background:transparent;color:var(--mut);border:1.5px solid var(--line)}
+.btn.del.armed{background:#c62828;color:#fff;border-color:#c62828}
+.rec{display:grid;grid-template-columns:minmax(0,1fr) 64px 86px 36px;gap:6px;align-items:end;margin-top:8px}
+.rec span{font-size:12px;color:var(--mut);font-weight:700}
+.x{border:0;background:transparent;color:var(--mut);font-size:22px;cursor:pointer;min-height:44px}
+.hint{font-size:13px;color:var(--mut);margin:4px 0 0}
+.warn{color:var(--warn)}
+.fig{position:relative;height:clamp(300px,34vw,380px);background:linear-gradient(var(--berry2),var(--bg));border-radius:18px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 4px 0;font-size:13px;font-weight:700;color:var(--ink)}.lg{display:inline-flex;align-items:center;gap:6px}.lg i{width:14px;height:14px;border-radius:4px;border:1px solid rgba(0,0,0,.18);flex:none}.lg.gh{color:var(--mut);font-weight:600}.lg.gh i{border:1.5px dashed var(--mut)}
+.sum{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:14px 2px 6px}
+.big{font:600 clamp(30px,4vw,42px)/1 Fredoka,sans-serif;color:var(--acc);white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:12px}
+.comp h3{font-size:18px}
+.comp .k{font-size:13px;color:var(--mut);margin:2px 0 8px}
+.tag{display:inline-block;font:800 12px Nunito,sans-serif;border-radius:999px;padding:2px 9px;vertical-align:middle;white-space:nowrap}
+.t-massa{background:#f8e2b0;color:#6b4500}.t-recheio{background:#e9d2c8;color:#5a2f22}.t-cobertura{background:#f6dcc0;color:#7a4313}.t-calda{background:#d8ecf3;color:#134e5e}.t-complemento{background:#e3ecd2;color:#3d5216}.t-extra{background:var(--line);color:var(--ink)}
+table{width:100%;border-collapse:collapse}
+td,th{padding:6px 0;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+th{font-size:13px;color:var(--mut)}
+td.q,th.q{text-align:right;font-weight:800;white-space:nowrap;padding-left:10px;font-variant-numeric:tabular-nums}
+td small{display:block;color:var(--mut);font-weight:600}
+td small.warn{color:var(--warn)}
+details{margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+summary{cursor:pointer;font-weight:800}
+.scroll{overflow-x:auto}
+.list{display:grid;gap:10px}
+.item{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
+.item b{font-size:17px}
+.item .acts{display:flex;gap:6px;flex-wrap:wrap}
+#e-rend.bad{border-color:#c62828}
+.erow{display:grid;grid-template-columns:minmax(0,1fr) 80px 16px 28px;gap:6px;align-items:center;margin-top:6px}.eq.bad{border-color:#c62828}.erow .u{font-weight:700;color:var(--mut)}
+.prev{margin-top:10px}
+.prev td:first-child{width:62%}
+.status{font-size:14px;color:var(--mut);margin:0 0 12px}
+#capa{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2vh;background:linear-gradient(#70341c,#3a160a);color:#fffaf4;text-align:center;padding:24px;transition:opacity .5s}
+#capa.sai{opacity:0;pointer-events:none}
+#capa .lg{width:min(30vw,22vh,170px);aspect-ratio:1;border-radius:50%;background:#fdf9f6;display:grid;place-items:center;overflow:hidden}
+#capa .lg img{width:88%}
+#capa .ft{width:min(52vw,34vh,300px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid #e8aa60}
+#capa b{font:600 clamp(36px,6vh,64px)/1.05 Fredoka,sans-serif}
+#capa i{font:600 clamp(17px,2.4vh,24px) Fredoka,sans-serif;color:#e8aa60;font-style:normal}
+#capa small{position:absolute;bottom:4vh;left:0;right:0;font:600 12px Nunito,sans-serif;letter-spacing:.14em;color:#d6b496}
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+[hidden]{display:none!important}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:34px 22px;background:var(--berry2);border-radius:18px}
+.empty img{width:min(240px,70%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:0 8px 24px rgba(82,36,20,.25)}
+.empty b{font:600 22px Fredoka,sans-serif;color:var(--acc)}
+.ver{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:5;box-shadow:0 6px 18px rgba(0,0,0,.25);border-radius:999px;padding:12px 22px;white-space:nowrap}
+@media(min-width:861px){.ver{display:none!important}}
+@media(max-width:600px){.fig{height:235px}.rec{grid-template-columns:minmax(0,1fr) 56px 78px 32px}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo" id="logo"><img alt="Doces de Mãe" src="data:image/webp;base64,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"></div><div style="flex:0 1 auto"><h1>Medida Certa</h1><p class="tag2">para cada diâmetro de bolo</p><p class="by"><img alt="" src="data:image/webp;base64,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">por Telma Cristina</p></div><p class="intro">Escolha um bolo pronto ou monte o seu. O app calcula a massa, os recheios, a cobertura e a calda em gramas para o tamanho da sua forma.</p></div>
+
+</header>
+<div class="tabbar">
+  <nav class="tabs" role="tablist">
+    <button id="tab-calc" role="tab" aria-selected="true">Calcular bolo</button>
+    <button id="tab-rec" role="tab" aria-selected="false">Receitas</button>
+  </nav>
+</div>
+
+<main class="wrap">
+<section id="v-calc">
+  <div class="grid">
+    <div class="ctrl">
+      <div class="panel pick">
+        <h2>Qual bolo?</h2>
+        <select id="mont" aria-label="Bolo montado"></select>
+        <p class="hint" id="mont-hint"></p>
+        <button class="btn del sm" id="mont-del" type="button" hidden style="margin-top:8px">Excluir este bolo salvo</button>
+      </div>
+      <div class="panel">
+        <h2>1. Forma</h2>
+        <div class="chips" id="fav"></div>
+        <div class="seg" id="shape" style="margin-top:12px">
+          <button data-v="redonda" aria-pressed="true">Redonda</button>
+          <button data-v="quadrada" aria-pressed="false">Quadrada</button>
+          <button data-v="retangular" aria-pressed="false">Retangular</button>
+        </div>
+        <div class="chips" id="chips"></div>
+        <div class="row">
+          <div><label for="d" id="lbl-d">Diâmetro (cm)</label><input id="d" type="number" inputmode="decimal" min="4" max="80" step="0.5"></div>
+          <div id="box-l" hidden><label for="l">Comprimento (cm)</label><input id="l" type="number" inputmode="decimal" min="4" max="80" step="0.5"></div>
+          <div><label for="h">Altura (cm)</label><input id="h" type="number" inputmode="decimal" min="2" max="30" step="0.5"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>2. Massa</h2>
+        <select id="massa" aria-label="Receita de massa"></select>
+        <div class="row">
+          <div><label for="n">Quantas formas</label><input id="n" type="number" inputmode="numeric" min="1" max="10" step="1"></div>
+          <div style="flex:2 1 160px"><p class="hint" id="massa-hint"></p></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>3. Recheios</h2>
+        <div id="recs"></div>
+        <div class="row" style="margin-top:10px"><button class="btn alt sm" id="addrec" style="flex:0 0 auto">+ Recheio</button><button class="btn alt sm" id="addfr" style="flex:0 0 auto">+ Fruta ou geleia</button></div>
+        <p class="hint">Escolha o sabor e quantas camadas. As gramas de cada camada vêm sozinhas da receita, para o tamanho da forma. Só troque o número se, neste bolo, quiser colocar mais ou menos.</p>
+      </div>
+      <div class="panel">
+        <h2>4. Cobertura</h2>
+        <select id="cob" aria-label="Cobertura"></select>
+        <label for="cobg">Gramas de cobertura</label>
+        <input id="cobg" type="number" inputmode="decimal" min="0" step="10">
+      </div>
+      <div class="panel">
+        <h2>5. Calda para umedecer</h2>
+        <select id="calda" aria-label="Calda para umedecer"></select>
+        <label for="caldaml">ml em cada disco de massa</label>
+        <input id="caldaml" type="number" inputmode="decimal" min="0" step="5">
+      </div>
+      <div class="panel" hidden>
+        <h2>6. Ajustes</h2>
+        <div class="row">
+          <div><label for="mg">Margem de sobra</label>
+            <select id="mg"><option value="0">Sem sobra</option><option value="5">+5%</option><option value="10">+10%</option><option value="15">+15%</option></select></div>
+          <div><label for="fat">Fatias na forma de 25 cm</label><input id="fat" type="number" inputmode="numeric" min="1" step="1"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="out">
+      <div class="empty" id="empty"><img src="data:image/webp;base64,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" alt="Telma Cristina"><b>Seu bolo aparece aqui</b><p class="hint" style="font-size:15px;max-width:340px">Escolha um bolo pronto em “Qual bolo?” ou monte o seu: forma, massa, recheio, cobertura e calda. O desenho e as quantidades em gramas aparecem aqui.</p></div>
+      <div id="res">
+      <div class="fig" id="fig"><svg id="cake" role="img" aria-label="Desenho do bolo no tamanho escolhido"></svg></div>
+      <div class="leg" id="leg"></div>
+      <div class="sum">
+        <div><div class="big" id="peso">–</div><div class="hint">bolo pronto, aproximado</div></div>
+        <div style="flex:1 1 240px"><div id="resumo" style="font-weight:800"></div><div class="hint" id="resumo2"></div></div>
+        <button class="btn" id="sv-open" type="button">Salvar este bolo</button>
+      </div>
+      <div class="row" id="sv-box" hidden style="align-items:center;margin:4px 0 10px">
+        <input id="sv-nome" maxlength="60" placeholder="Nome do bolo, ex.: Ninho com morango 25 cm" style="flex:3 1 220px">
+        <button class="btn" id="sv-ok" type="button" style="flex:0 0 auto">Salvar</button>
+        <button class="btn alt" id="sv-no" type="button" style="flex:0 0 auto">Cancelar</button>
+      </div>
+      <div class="cards" id="cards"></div>
+      <details><summary>Como o cálculo é feito</summary>
+        <p>O app usa a tabela de quantidades por forma abaixo. Para outros tamanhos, ele parte da forma mais parecida da tabela e aumenta ou diminui pela área (massa e recheio) ou pela superfície do topo mais a lateral (cobertura). A calda segue a tabela por diâmetro (15 cm = 50 ml, 20 cm = 80 ml, 25 cm = 100 ml, 30 cm = 120 ml por disco); nas formas quadradas e retangulares vale o lado maior.</p>
+        <p>Cada receita tem um rendimento. O app divide a quantidade que o bolo precisa pelo rendimento e multiplica todos os ingredientes por esse número. Quando a receita tem uma versão própria para aquela forma, ela é usada direto.</p>
+        <div class="scroll"><table id="ttab"></table></div>
+        <p class="hint">Massa crua para forma de 10 cm de altura (as massas com versão própria por forma usam a sua receita), recheio por camada, calda por disco de massa.</p>
+      </details>
+      </div>
+    </div>
+  </div>
+<button class="btn ver" id="ver" hidden></button>
+</section>
+
+<section id="v-rec" hidden>
+  <p class="status" id="status">Carregando receitas…</p>
+  <div class="row" id="backup" style="margin:-4px 0 16px;gap:8px">
+    <button class="btn alt sm" id="bk-save" style="flex:0 0 auto">Salvar cópia das minhas receitas e bolos</button>
+    <button class="btn alt sm" id="bk-load" style="flex:0 0 auto">Recuperar cópia</button>
+    <input type="file" id="bk-file" accept=".json,application/json" hidden>
+  </div>
+  <div class="row" style="margin-bottom:14px;align-items:center">
+    <h2 style="flex:3 1 220px;font-size:28px">Receitas</h2>
+    <button class="btn" id="novo" style="flex:0 0 auto">+ Nova receita</button>
+  </div>
+  <div class="panel" id="editor" hidden>
+    <h2 id="ed-t">Nova receita</h2>
+    <label for="e-nome">1. Nome da receita</label>
+    <input id="e-nome" maxlength="80" placeholder="Ex.: Brigadeiro de Ninho">
+    <label>2. O que é?</label>
+    <div class="seg" id="e-tipo">
+      <button data-v="massa" aria-pressed="true">Massa</button><button data-v="recheio" aria-pressed="false">Recheio</button><button data-v="cobertura" aria-pressed="false">Cobertura</button><button data-v="calda" aria-pressed="false">Calda</button><button data-v="complemento" aria-pressed="false">Outro</button>
+    </div>
+    <label>3. Ingredientes em gramas</label>
+    <div id="e-rows"></div>
+    <button class="btn alt sm" id="e-add" type="button" style="margin-top:8px">+ Ingrediente</button>
+    <p class="hint">Escreva cada ingrediente em gramas, como na ficha técnica.</p>
+    <label for="e-rend">4. Rendimento: quanto essa receita rende pronta (g) <span class="warn">*</span></label>
+    <input id="e-rend" type="number" inputmode="decimal" min="0" step="10" placeholder="Ex.: 1200">
+    <p class="hint"><b>Obrigatório.</b> Pese a receita pronta e escreva aqui. É com esse número que o app calcula a quantidade para cada forma.</p>
+    <label id="pf-t">5. Quanto você usa em cada forma</label>
+    <p class="hint" id="pf-h">Escreva só as formas que você usa. O app usa esses números no cálculo; nas outras formas, ele calcula a partir da mais parecida.</p>
+    <div id="pf-rows"></div>
+    <label for="e-obs">6. Modo de preparo e dicas (opcional)</label>
+    <textarea id="e-obs" rows="4"></textarea>
+    <div class="row" style="margin-top:14px;align-items:center">
+      <button class="btn" id="e-save" style="flex:0 0 auto">Salvar receita</button>
+      <button class="btn alt" id="e-cancel" style="flex:0 0 auto">Cancelar</button>
+      <span class="hint" id="e-msg" style="flex:1 1 160px"></span>
+    </div>
+  </div>
+  <div class="panel" id="viewer" hidden></div>
+  <div class="row" style="margin-top:6px"><input id="busca" placeholder="Buscar receita" aria-label="Buscar receita"></div>
+  <div class="list" id="lista" style="margin-top:14px"></div>
+</section>
+</main>
+<div id="capa" role="presentation"><div class="lg"><img alt="Doces de Mãe" id="capa-lg"></div><img class="ft" alt="Telma Cristina" id="capa-ft"><b>Medida Certa</b><i>para cada diâmetro de bolo</i><small>POR TELMA CRISTINA · DOCES DE MÃE</small></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:1});
+const nf2=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:2});
+const SIZES=[10,12,14,15,16,18,20,22,24,25,26,28,30];
+const FAV=[{forma:'redonda',d:25,t:'Redonda 25'},{forma:'retangular',d:30,l:22,t:'30 × 22'},{forma:'quadrada',d:30,t:'30 × 30'},{forma:'redonda',d:20,t:'Redonda 20'}];
+const ROLE={massa:['Massa','massa'],recheio:['Recheio','recheio'],fruta:['Fruta do recheio','complemento'],recob:['Recheio e cobertura','recheio'],cobertura:['Cobertura','cobertura'],calda:['Calda','calda']};
+const TIPO={massa:'Massa',recheio:'Recheio',cobertura:'Cobertura',calda:'Calda',complemento:'Complemento',extra:'Extras'};
+/* Tabela de quantidades por forma (apostila Festival de Fatias). Altura de referência 10 cm. */
+const TAB=[
+ {forma:'redonda',d:15,calda:50},
+ {forma:'redonda',d:20,calda:80},
+ {forma:'redonda',d:25,massa:1400,recheio:1000,cobertura:800,calda:100},
+ {forma:'redonda',d:30,calda:120},
+ {forma:'retangular',d:30,l:22,recheio:1300,cobertura:1100},
+ {forma:'quadrada',d:30,massa:2600,recheio:1500}
+];
+let BOLOS=[],LIB=[],MINE=[],MONT=[],db=null,uid=null,owner=false;
+const all=()=>[...LIB,...MINE];
+const byId=id=>id?all().find(r=>r.id===id):null;
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+BOLOS=load('cb_bolos',[]).filter(b=>b&&b.nome&&b.st);
+let S=Object.assign({mont:'',forma:'redonda',d:25,l:22,h:10,n:1,massa:'',recs:[],cob:'',cobG:'',cobF:null,calda:'',caldaMl:'',caldaF:null,extras:[],ref:null,mg:'0',fat:14},load('cb_calc2',{}));if(+S.fat>60)S.fat=14;S.extras=[];S.mg='0';
+
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)};
+const num=(v,d)=>{const x=parseFloat(String(v??'').replace(',','.'));return isFinite(x)&&x>0?x:d};
+const area=f=>f.forma==='redonda'?Math.PI*(f.d/2)**2:f.forma==='quadrada'?f.d*f.d:f.d*(f.l||f.d);
+const perim=f=>f.forma==='redonda'?Math.PI*f.d:f.forma==='quadrada'?4*f.d:2*(f.d+(f.l||f.d));
+const surf=(f,H)=>area(f)+perim(f)*H;
+const same=(a,b)=>!!(a&&b&&a.forma===b.forma&&+a.d===+b.d&&(a.forma!=='retangular'||+a.l===+b.l));
+const formaTxt=f=>!f?'':f.forma==='retangular'?`${nf.format(f.d)} × ${nf.format(f.l||f.d)} cm`:`${f.forma} ${nf.format(f.d)} cm`;
+const T=()=>({forma:S.forma,d:num(S.d,25),l:num(S.l,22)});
+/* quanto o bolo precisa de cada parte, a partir da forma mais parecida da tabela */
+function need(kind,t,H){
+  if(kind==='calda'){/* tabela da Telma é por diâmetro: 15=50, 20=80, 25=100, 30=120 ml por disco; forma quadrada ou retangular usa o lado maior */
+    const D=t.forma==='retangular'?Math.max(t.d,t.l||t.d):t.d,P=TAB.filter(a=>a.calda!=null&&a.forma==='redonda').map(a=>[a.d,a.calda]).sort((x,y)=>x[0]-y[0]);
+    if(D<=P[0][0])return P[0][1]*(D/P[0][0])**2;const L=P[P.length-1];if(D>=L[0])return L[1]*(D/L[0])**2;
+    for(let i=1;i<P.length;i++)if(D<=P[i][0]){const [d0,v0]=P[i-1],[d1,v1]=P[i];return v0+(v1-v0)*(D-d0)/(d1-d0)}}
+  let best=null,bd=1e9;
+  for(const a of TAB){if(a[kind]==null)continue;const dd=Math.abs(Math.log(area(a)/area(t)))+(same(a,t)?-1:0);if(dd<bd){bd=dd;best=a}}
+  if(!best)return 0;
+  if(kind==='cobertura')return best[kind]*surf(t,H||10)/surf(best,10);
+  return best[kind]*area(t)/area(best);
+}
+const sumIng=r=>r.ingredientes.reduce((s,g)=>s+(g.u==='g'||g.u==='ml'?+g.q:0),0);
+const rendOf=r=>num(r.rend,0)||sumIng(r)||1;
+/* receita com versões por forma (tabela): usa a da forma mais parecida */
+const pickTab=(r,t)=>{const tb=(r&&r.tabela||[]).filter(e=>e&&e.ingredientes&&num(e.rend,0));if(r.tipo==='massa'||!tb.length)return{ing:r.ingredientes,rend:rendOf(r)};const e=tb.find(e=>same(e,t))||tb.reduce((a,e)=>Math.abs(Math.log(area(e)/area(t)))<Math.abs(Math.log(area(a)/area(t)))?e:a);return{ing:e.ingredientes,rend:num(e.rend,0)}};
+/* tira contagens fixas como "(8 ovos)" do nome: elas não mudam com o tamanho */
+const nomeIng=n=>String(n).replace(/\s*\((?:cerca de |aprox\.? ?)?\d+[^)]*?\b(?:ovos?|embalagens?|unidades?)\)/gi,'').trim();
+/* gramas por camada: recheio pela tabela da forma; fruta e geleia pelo padrão dela na forma de 25 cm */
+/* quanto a receita usa em cada forma (a aluna escreve no cadastro): exata se for a mesma forma, senão parte da mais parecida */
+const porF=(r,t,H)=>{const L=(r&&r.porForma||[]).filter(e=>e&&num(e.g,0)>0);if(!L.length)return null;const e=L.find(e=>same(e,t))||L.reduce((a,e)=>Math.abs(Math.log(area(e)/area(t)))<Math.abs(Math.log(area(a)/area(t)))?e:a);
+  if(same(e,t))return num(e.g,0);return r.tipo==='cobertura'?num(e.g,0)*surf(t,H||10)/surf(e,H||10):r.tipo==='calda'?num(e.g,0)*Math.sqrt(area(t)/area(e)):num(e.g,0)*area(t)/area(e)};
+const defPer=(r,t)=>porF(r,t)??(r&&num(r.porCamada,0)?num(r.porCamada,0)*area(t)/area({forma:'redonda',d:25}):need('recheio',t));
+
+function opts(tipos,sel,none){
+  const grp=[['Biblioteca',LIB],['Minhas receitas',MINE]];
+  let h=none!=null?`<option value="">${none}</option>`:'';
+  for(const tp of tipos)for(const [g,arr] of grp){const a=arr.filter(r=>r.tipo===tp).sort((x,y)=>x.nome.localeCompare(y.nome,'pt'));if(a.length)h+=`<optgroup label="${g}: ${TIPO[tp]}">${a.map(r=>`<option value="${esc(r.id)}"${r.id===sel?' selected':''}>${esc(r.nome)}</option>`).join('')}</optgroup>`}
+  return h;
+}
+function fmtQ(q,u){
+  if(u==='a gosto')return 'a gosto';
+  if(u==='un')return (q<10?nf.format(Math.round(q*10)/10):nf.format(Math.round(q)))+' un';
+  return nf.format(q<20?Math.round(q*10)/10:Math.round(q))+' '+u;
+}
+const eggNote=(g,q)=>/\bovos?\b/i.test(g.n)&&g.u==='g'?`<small>≈ ${nf.format(Math.round(q/50*2)/2)} ovos de 50 g</small>`:'';
+
+function calc(){
+  const t=T(),h=num(S.h,10),n=Math.max(1,Math.round(num(S.n,1))),mg=1+(+S.mg)/100;
+  const H=h*n,comps=[];
+  const m=byId(S.massa);
+  let massaNeed=(porF(m,t)??need('massa',t))*h/10*n;
+  const tbs=m?(m.tabela||[]).filter(e=>e&&e.ingredientes&&num(e.rend,0)):[];
+  if(m&&tbs.length){
+    const tb=tbs.find(e=>same(e,t))||tbs.reduce((a,e)=>Math.abs(Math.log(area(e)/area(t)))<Math.abs(Math.log(area(a)/area(t)))?e:a);
+    const k=area(t)/area(tb)*h/10*n;massaNeed=num(tb.rend,0)*k;
+    comps.push({role:'massa',r:m,ing:tb.ingredientes,f:k*mg,g:massaNeed,how:same(tb,t)&&k===1?`receita para ${formaTxt(tb)}`:`a partir da receita para ${formaTxt(tb)}`});
+  }else if(m)comps.push({role:'massa',r:m,ing:m.ingredientes,f:massaNeed/rendOf(m)*mg,g:massaNeed});
+  let camS=0,recW=0;
+  for(const x of S.recs){const r=byId(x.id);const c=Math.max(0,num(x.c,1));if(!r||r.tipo!=='complemento')camS+=c;
+    const per=x.g?num(x.g,0)*area(t)/area(x.gf||t):defPer(r,t);const tot=per*c;recW+=tot;
+    if(r){const P=pickTab(r,t),how=`${nf.format(c)} camada(s) de ${nf.format(Math.round(per))} g`,o=comps.find(z=>z.r===r);if(o){o.f+=tot/P.rend*mg;o.g+=tot;o.how+=' + '+how}else comps.push({role:r.tipo==='complemento'?'fruta':'recheio',r,ing:P.ing,f:tot/P.rend*mg,g:tot,how})}}
+  const cam=Math.ceil(camS-0.01);
+  const cb=byId(S.cob);let cobW=0;
+  if(cb){cobW=S.cobG?num(S.cobG,0)*surf(t,H)/surf(S.cobF||t,H):(porF(cb,t,H)??need('cobertura',t,H));{const P=pickTab(cb,t),o=comps.find(z=>z.r===cb);if(o){o.f+=cobW/P.rend*mg;o.g+=cobW;o.how+=` + ${nf.format(Math.round(cobW))} g de cobertura`;o.role='recob'}else comps.push({role:'cobertura',r:cb,ing:P.ing,f:cobW/P.rend*mg,g:cobW,how:''})}}
+  const discos=Math.max(1,cam+1);
+  const cd=byId(S.calda);let caldaW=0;
+  if(cd){const per=S.caldaMl?num(S.caldaMl,0)*area(t)/area(S.caldaF||t):(porF(cd,t)??need('calda',t));caldaW=per*discos;comps.push({role:'calda',r:cd,ing:pickTab(cd,t).ing,f:caldaW/pickTab(cd,t).rend*mg,g:caldaW,how:`${discos} discos × ${nf.format(Math.round(per))} ml`})}
+  const k=S.ref?area(t)/area(S.ref):1;
+  const ex=(S.extras||[]).map(e=>({...e,q:e.u==='un'?Math.max(1,Math.round(e.q*k)):e.q*k*mg}));
+  const exW=ex.reduce((s,e)=>s+(e.u==='g'&&!e.deco?e.q:0),0);
+  const total=massaNeed+recW+cobW+caldaW+exW;
+  const RO=['massa','recheio','recob','fruta','cobertura','calda'];comps.sort((x,y)=>RO.indexOf(x.role)-RO.indexOf(y.role));
+  return {t,h,n,H,cam,discos,recW,comps,ex,total,massaNeed};
+}
+
+function render(){
+  save('cb_calc2',S);
+  $('mont').innerHTML='<option value="">Montar do meu jeito</option>'+(BOLOS.length?`<optgroup label="Meus bolos salvos">${BOLOS.map(b=>`<option value="meu:${esc(b.id)}"${'meu:'+b.id===S.mont?' selected':''}>${esc(b.nome)}</option>`).join('')}</optgroup>`:'')+(MONT.length?`<optgroup label="Bolos prontos da Telma">${MONT.map(m=>`<option value="${esc(m.id)}"${m.id===S.mont?' selected':''}>${esc(m.nome)}</option>`).join('')}</optgroup>`:'');
+  const mo=MONT.find(m=>m.id===S.mont);
+  const mb=BOLOS.find(b=>'meu:'+b.id===S.mont);$('mont-del').hidden=!mb;
+  $('mont-hint').textContent=mb?'Bolo salvo por você. Pode mudar o que quiser e salvar de novo.':mo?`Receita original para forma ${formaTxt(mo.forma)}${mo.fatias?`, ${mo.fatias} fatias`:''}. Mude a forma que tudo se ajusta.${mo.obs?' '+mo.obs:''}`:'Escolha um bolo pronto da Telma, ou monte do seu jeito nos passos abaixo.';
+  $('fav').innerHTML=FAV.map((f,i)=>`<button data-i="${i}" aria-pressed="${same(f,T())}">${f.t}</button>`).join('');
+  for(const b of $('shape').children)b.setAttribute('aria-pressed',b.dataset.v===S.forma);
+  $('lbl-d').textContent=S.forma==='redonda'?'Diâmetro (cm)':S.forma==='quadrada'?'Lado (cm)':'Largura (cm)';
+  $('box-l').hidden=S.forma!=='retangular';
+  $('chips').innerHTML=S.forma==='retangular'?'':SIZES.map(s=>`<button data-s="${s}" aria-pressed="${num(S.d,0)===s}">${s}</button>`).join('');
+  $('d').value=S.d;$('l').value=S.l;$('h').value=S.h;$('n').value=S.n;$('mg').value=S.mg;$('fat').value=S.fat;
+  $('massa').innerHTML=opts(['massa'],S.massa,'Escolha a massa');
+  $('cob').innerHTML=opts(['cobertura','recheio'],S.cob,'Sem cobertura');
+  $('calda').innerHTML=opts(['calda'],S.calda,'Sem calda');
+  const C=calc(),t=C.t;
+  $('massa-hint').textContent=S.massa?`Esta forma leva cerca de ${nf.format(Math.round(C.massaNeed/10)*10)} g de massa.`:'';
+  const ok=!!(S.mont||S.massa||S.cob||S.calda||S.recs.some(x=>x.id));render.ok=ok;$('empty').hidden=ok;$('res').hidden=!ok;
+  $('ver').textContent=`Ver o bolo · ${nf.format(Math.round(C.total/50)*50)} g ↓`;if(typeof verUp==='function')verUp();
+  $('recs').innerHTML=S.recs.map((x,i)=>{const gv=x.g?Math.round(num(x.g,0)*area(t)/area(x.gf||t)):'';
+    return `<div class="rec"><div><span>Recheio</span><select data-i="${i}" class="rsel" aria-label="Recheio ${i+1}">${opts(['recheio','complemento'],x.id,'Escolha')}</select></div><div><span>Camadas</span><input data-i="${i}" class="rcam" type="number" inputmode="decimal" min="0.5" step="0.5" value="${esc(x.c)}" aria-label="Camadas"></div><div><span>g por camada</span><input data-i="${i}" class="rg" type="number" inputmode="numeric" placeholder="${Math.round(defPer(byId(x.id),t))}" value="${gv}" aria-label="Gramas por camada"></div><button class="x" data-i="${i}" aria-label="Remover recheio">×</button></div>`}).join('')||'<p class="hint">Sem recheio.</p>';
+  $('cobg').placeholder=Math.round(porF(byId(S.cob),t,C.H)??need('cobertura',t,C.H))+' (da receita)';
+  $('cobg').value=S.cobG?Math.round(num(S.cobG,0)*surf(t,C.H)/surf(S.cobF||t,C.H)):'';
+  $('caldaml').placeholder=Math.round(porF(byId(S.calda),t)??need('calda',t))+' (da receita)';
+  $('caldaml').value=S.caldaMl?Math.round(num(S.caldaMl,0)*area(t)/area(S.caldaF||t)):'';
+  let shop={},txt=[`BOLO — forma ${formaTxt(t)}, altura ${nf.format(C.h)} cm`];
+  const addShop=(n,u,q)=>{const k=n.trim().toLowerCase()+'|'+u;shop[k]=shop[k]||{n:n.trim(),u,q:0};shop[k].q+=q};
+  let html=C.comps.map(c=>{
+    const r=c.r;
+    txt.push('',`${ROLE[c.role][0].toUpperCase()}: ${r.nome} (${nf.format(Math.round(c.g))} ${r.tipo==='calda'?'ml':'g'})`);
+    const rows=c.ing.map(g=>{const q=g.q*c.f;addShop(g.n,g.u,g.u==='a gosto'?0:q);
+      txt.push(`- ${nomeIng(g.n)}: ${fmtQ(q,g.u)}`);
+      return `<tr><td>${esc(nomeIng(g.n))}${eggNote(g,q)}</td><td class="q">${esc(fmtQ(q,g.u))}</td></tr>`}).join('');
+    return `<div class="panel comp"><h3><span class="tag t-${esc(ROLE[c.role][1])}">${esc(ROLE[c.role][0])}</span> ${esc(r.nome)}</h3>
+      <div class="k">Pronto: cerca de ${nf.format(Math.round(c.g/10)*10)} ${r.tipo==='calda'?'ml':'g'}${c.how&&c.how!=='cobertura'?' · '+esc(c.how):''} · ${nf2.format(c.f)}× a receita</div>
+      <table>${rows}</table>${r.nota?`<p class="hint warn">${esc(r.nota)}</p>`:''}</div>`}).join('');
+  if(C.ex.length){txt.push('','EXTRAS E DECORAÇÃO');
+    html+=`<div class="panel comp"><h3><span class="tag t-extra">Extras</span> Montagem e decoração</h3><div class="k">Ajustado para o tamanho da forma</div><table>${C.ex.map(e=>{txt.push(`- ${e.n}: ${fmtQ(e.q,e.u)}`);addShop(e.n,e.u,e.q);return `<tr><td>${esc(e.n)}</td><td class="q">${esc(fmtQ(e.q,e.u))}</td></tr>`}).join('')}</table></div>`}
+  $('cards').innerHTML=html||'<div class="panel">Escolha um bolo pronto ou uma massa para começar. As receitas aparecem quando a Biblioteca carregar.</div>';
+  const R25={forma:'redonda',d:25},mo2=MONT.find(m=>m.id===S.mont);
+  const fref=mo2&&mo2.fatias&&mo2.forma?mo2.forma:R25,fbase=mo2&&mo2.fatias?(same(mo2.forma,R25)?num(S.fat,14):+mo2.fatias):num(S.fat,14);
+  const nFat=Math.max(1,Math.round(fbase*area(t)/area(fref)));
+  $('peso').textContent=nf.format(Math.round(C.total/50)*50)+' g';
+  $('resumo').textContent=`Forma ${formaTxt(t)} · rende cerca de ${nFat} fatias de ${nf.format(Math.round(C.total/nFat/10)*10)} g`;
+  $('resumo2').textContent=`${C.discos} disco(s) de massa e ${C.cam} camada(s) de recheio${+S.mg?` · com ${S.mg}% de sobra nos ingredientes`:''}.`;
+  const sh=Object.values(shop).sort((a,b)=>a.n.localeCompare(b.n,'pt'));
+  render.txt=txt.join('\n');
+  draw(C);
+}
+function tabTable(){
+  const c=v=>v==null?'<td class="q">–</td>':`<td class="q">${nf.format(v)}</td>`;
+  $('ttab').innerHTML='<tr><th>Forma</th><th class="q">Massa g</th><th class="q">Recheio g/camada</th><th class="q">Cobertura g</th><th class="q">Calda ml/disco</th></tr>'+TAB.map(a=>`<tr><td>${formaTxt(a)}</td>${c(a.massa)}${c(a.recheio)}${c(a.cobertura)}${c(a.calda)}</tr>`).join('');
+}
+
+const fig=$('fig'),svg=$('cake');
+function shade(hex,f){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const m=v=>Math.max(0,Math.min(255,Math.round(f<0?v*(1+f):v+(255-v)*f)));return '#'+[m(r),m(g),m(b)].map(v=>v.toString(16).padStart(2,'0')).join('')}
+function corDe(r,kind){const s=((r&&r.nome)||'').toLowerCase();
+  if(kind==='massa')return /red velvet/.test(s)?'#a8323a':/chocolate|cacau/.test(s)?'#6e3b22':/lim[aã]o/.test(s)?'#f0d37f':'#eec27f';
+  if(kind==='fruta')return /morango/.test(s)?'#d92b3f':/uva/.test(s)?'#7b2f6b':/amora|vermelh/.test(s)?'#6d1838':/abacaxi/.test(s)?'#f4c72a':/ameixa/.test(s)?'#4b1d2c':/maracuj/.test(s)?'#f2b632':'#c0392b';
+  if(kind==='cob')return /chocolate|ganache|matilda|trufado|choconozes|ferrero/.test(s)&&!/lim[aã]o|maracuj/.test(s)?'#5b2d1b':/maracuj/.test(s)?'#f6d57f':'#fbf3e3';
+  return /doce de leite/.test(s)?'#c27c3a':/maracuj/.test(s)?'#f3c64e':/lim[aã]o/.test(s)?'#eef0a8':/coco/.test(s)?'#fffaf0':/kinder/.test(s)?'#ecdcbc':/ferrero|matilda|trufado|nozes|chocolate|choconozes/.test(s)&&!/lim[aã]o|maracuj/.test(s)?'#4a2516':'#f8e8c8'}
+function draw(C){
+  C=C||calc();
+  const W=fig.clientWidth,Hh=fig.clientHeight;if(!W)return;
+  const t=C.t,round=t.forma==='redonda',m=byId(S.massa),cb=byId(S.cob),cd=byId(S.calda);
+  const recs=S.recs.map(x=>({x,r:byId(x.id)})),main=recs.filter(o=>!o.r||o.r.tipo!=='complemento'),frs=recs.filter(o=>o.r&&o.r.tipo==='complemento');
+  const cakeH=C.H,recH=C.cam?Math.min(C.recW/(area(t)*1.1),cakeH*.4):0;
+  const dW=t.forma==='retangular'?Math.max(t.d,t.l):t.d,dD=t.forma==='retangular'?Math.min(t.d,t.l):t.d;
+  const sliceF=.42,gap=Math.max(14,W*.03);
+  const k=Math.min((W-90)/(dW*(1+sliceF)+ (round?0:dD*.45)+gap/6),(Hh-96)/(cakeH+dD*.34+2.5));
+  const w=dW*k,ry=round?w*.16:0,bx=round?0:dD*k*.22,by=round?0:dD*k*.15;
+  const totW=w+bx+gap+w*sliceF;const x0=(W-totW)/2+14;const ryy=round?w*.16:by,contH=cakeH*k+ryy*2+22+52;const base=Math.min(Hh-52-(round?ryy:0),(Hh+contH)/2-52-(round?ryy:0));
+  const cobOn=!!cb,c1=cobOn?Math.max(4,.6*k):0;
+  /* camadas de baixo para cima */
+  const bands=[];const dh=(cakeH-recH)/C.discos,rh=C.cam?recH/C.cam:0;let yy=0,ri=0,left=main.map(o=>Math.max(0,num(o.x.c,1)));
+  for(let i=0;i<C.discos;i++){bands.push({kind:'massa',h:dh,col:m?corDe(m,'massa'):null,soak:!!cd});yy+=dh;
+    if(i<C.cam){while(ri<left.length&&left[ri]<=0.01)ri++;const o=main[ri];if(o)left[ri]-=1;
+      bands.push({kind:'rec',h:rh,col:o&&o.r?corDe(o.r,'rec'):null,idx:i});yy+=rh}}
+  const P=[];
+  const band=(y1,y2,col,ghost,xL,wd)=>{ // y1 base, y2 topo (px)
+    const st=ghost?`fill="none" stroke="var(--mut)" stroke-dasharray="5 5" stroke-width="1.3"`:`fill="${col}"`;
+    if(round)return `<path d="M${xL},${y2} L${xL},${y1} A${wd/2},${ry} 0 0 0 ${xL+wd},${y1} L${xL+wd},${y2} A${wd/2},${ry} 0 0 1 ${xL},${y2}Z" ${st}/>`;
+    return `<rect x="${xL}" y="${y2}" width="${wd}" height="${y1-y2}" ${st}/>`+(ghost?'':`<path d="M${xL+wd},${y1} l${bx},${-by} V${y2-by} l${-bx},${by}Z" fill="${shade(col,-.18)}"/>`)};
+  let y=base;const cakeTop=base-cakeH*k;
+  const dots=(y1,y2,xL,wd,col,seed,n,straight)=>{let s='';for(let j=0;j<n;j++){const u=((seed*37+j*61)%97)/97,v=((seed*53+j*29)%89)/89;const cx=xL+6+u*(wd-12),cy=y2+(y1-y2)*(.25+.5*v)+(round&&!straight?ry*Math.sin(Math.PI*(cx-xL)/wd):0);s+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${Math.max(2.2,Math.min(5,(y1-y2)*.28)).toFixed(1)}" fill="${col}" stroke="${shade(col,-.3)}" stroke-width=".6"/>`}return s};
+  const stack=(xL,wd,straight)=>{let yb=base,out='';for(const b of bands){const y2=yb-b.h*k;
+      const col=b.col?(b.kind==='massa'&&b.soak?shade(b.col,-.1):b.col):null;
+      if(straight)out+=b.col?`<rect x="${xL}" y="${y2}" width="${wd}" height="${b.h*k+.5}" fill="${col}"/>`:`<rect x="${xL}" y="${y2}" width="${wd}" height="${b.h*k}" fill="none" stroke="var(--mut)" stroke-dasharray="5 5"/>`;
+      else out+=band(yb,y2,col,!b.col,xL,wd);
+      if(b.kind==='massa'&&b.col)out+=straight?`<rect x="${xL}" y="${y2}" width="${wd}" height="${Math.max(1.5,b.h*k*.12)}" fill="${shade(b.col,-.15)}" opacity=".7"/>`:'';
+      if(b.kind==='rec'&&b.col!==null||b.kind==='rec'&&frs.length)frs.forEach((f,fi)=>{if(b.idx<Math.max(1,Math.round(num(f.x.c,1))))out+=dots(yb,y2,xL,wd,corDe(f.r,'fruta'),b.idx*7+fi*13+(straight?3:0),Math.max(3,Math.round(wd/(straight?14:22))),straight)});
+      yb=y2}return out};
+  /* bolo inteiro */
+  let cake='';
+  if(cobOn){const cc=corDe(cb,'cob');
+    cake+=round?`<path d="M${x0-c1},${cakeTop-c1} L${x0-c1},${base} A${w/2+c1},${ry+c1*.3} 0 0 0 ${x0+w+c1},${base} L${x0+w+c1},${cakeTop-c1}Z" fill="${shade(cc,-.06)}" stroke="${shade(cc,-.28)}" stroke-width="1.2"/><ellipse cx="${x0+w/2}" cy="${cakeTop-c1}" rx="${w/2+c1}" ry="${ry+c1*.3}" fill="${cc}" stroke="${shade(cc,-.28)}" stroke-width="1.2"/>`
+      :`<rect x="${x0-c1}" y="${cakeTop-c1}" width="${w+2*c1}" height="${base-cakeTop+c1}" fill="${shade(cc,-.04)}" stroke="${shade(cc,-.28)}" stroke-width="1.2"/><path d="M${x0+w+c1},${base} l${bx},${-by} V${cakeTop-c1-by} l${-bx},${by}Z" fill="${shade(cc,-.15)}" stroke="${shade(cc,-.28)}" stroke-width="1.2"/><path d="M${x0-c1},${cakeTop-c1} l${bx},${-by} h${w+2*c1} l${-bx},${by}Z" fill="${cc}" stroke="${shade(cc,-.28)}" stroke-width="1.2"/>`;
+    const nR=Math.max(6,Math.round(w/26));for(let j=0;j<nR;j++){const a=Math.PI*(j+.5)/nR;const px=round?x0+w/2-Math.cos(a)*(w/2-4):x0+6+j*(w-12)/(nR-1||1),py=round?cakeTop-c1+Math.sin(a)*ry*.9:cakeTop-c1;
+      cake+=`<circle cx="${px.toFixed(1)}" cy="${(py-3).toFixed(1)}" r="${Math.max(4,w/45).toFixed(1)}" fill="${cc}" stroke="${shade(cc,-.22)}" stroke-width="1"/>`}
+    if(frs.length){const fc=corDe(frs[0].r,'fruta');for(let j=0;j<5;j++){const a=Math.PI*(j+1)/6;cake+=`<circle cx="${(x0+w/2-Math.cos(a)*w*.22).toFixed(1)}" cy="${(cakeTop-c1-ry*.15+Math.sin(a)*ry*.3).toFixed(1)}" r="${Math.max(4,w/40).toFixed(1)}" fill="${fc}"/>`}}
+  }else{cake+=stack(x0,w,false);
+    const topCol=bands.length&&bands[bands.length-1].col?bands[bands.length-1].col:null;
+    cake+=round?`<ellipse cx="${x0+w/2}" cy="${cakeTop}" rx="${w/2}" ry="${ry}" ${topCol?`fill="${shade(topCol,.08)}"`:'fill="none" stroke="var(--mut)" stroke-dasharray="5 5"'}/>`
+      :`<path d="M${x0},${cakeTop} l${bx},${-by} h${w} l${-bx},${by}Z" ${topCol?`fill="${shade(topCol,.08)}"`:'fill="none" stroke="var(--mut)" stroke-dasharray="5 5"'}/>`}
+  /* fatia ao lado, mostrando o recheio */
+  const sx=x0+w+bx+gap,sw=w*sliceF,sh=round?ry*1.2:by;
+  let slice=stack(sx,sw,true);
+  const sTop=cakeTop,tc=cobOn?corDe(cb,'cob'):(bands.length&&bands[bands.length-1].col)||null;
+  slice+=`<path d="M${sx},${sTop} L${sx+sw*.5},${sTop-sh} L${sx+sw},${sTop}Z" ${tc?`fill="${shade(tc,.1)}" stroke="${shade(tc,-.25)}" stroke-width="1"`:'fill="none" stroke="var(--mut)" stroke-dasharray="4 4"'}/>`;
+  if(cobOn){const cc=corDe(cb,'cob');slice+=`<rect x="${sx}" y="${sTop-2}" width="${sw}" height="${c1+2}" fill="${cc}"/><rect x="${sx+sw}" y="${sTop}" width="${c1}" height="${base-sTop}" fill="${shade(cc,-.06)}"/><rect x="${sx-c1}" y="${sTop}" width="${c1}" height="${base-sTop}" fill="${shade(cc,-.06)}"/>`}
+  const pw=(sx+sw-x0)/2+28,pcx=(x0+sx+sw+bx)/2;
+  svg.innerHTML=`<style>text{font-family:Nunito,sans-serif;font-weight:700;paint-order:stroke;stroke:var(--berry2);stroke-width:4px}</style>
+   <ellipse cx="${pcx}" cy="${base+(round?ry*.4:4)+8}" rx="${pw+8}" ry="${Math.max(10,ry*.5)}" fill="#000" opacity=".10"/>
+   <ellipse cx="${pcx}" cy="${base+(round?ry*.4:2)}" rx="${pw}" ry="${Math.max(9,ry*.55)}" fill="light-dark(#fff,#4a372c)" stroke="var(--line)" stroke-width="1.5"/>
+   ${cake}${slice}
+   <line x1="${x0}" x2="${x0+w}" y1="${base+ry+26}" y2="${base+ry+26}" stroke="var(--ink)"/><line x1="${x0}" x2="${x0}" y1="${base+ry+20}" y2="${base+ry+32}" stroke="var(--ink)"/><line x1="${x0+w}" x2="${x0+w}" y1="${base+ry+20}" y2="${base+ry+32}" stroke="var(--ink)"/>
+   <text x="${x0+w/2}" y="${base+ry+44}" text-anchor="middle" font-size="15" fill="var(--ink)">${esc(formaTxt(t).replace(/^[a-z]+ /,''))}</text>
+   <line x1="${x0-c1-12}" x2="${x0-c1-12}" y1="${cakeTop-c1}" y2="${base}" stroke="var(--ink)"/>
+   <text x="${x0-c1-18}" y="${(cakeTop+base)/2+5}" text-anchor="end" font-size="14" fill="var(--ink)">${esc(nf.format(cakeH))} cm</text>`;
+  /* legenda */
+  const chip=(col,txt,ghost)=>`<span class="lg${ghost?' gh':''}"><i style="background:${ghost?'transparent':col}"></i>${esc(txt)}</span>`;
+  const lg=[m?chip(corDe(m,'massa'),m.nome):chip('','Escolha a massa',1)];
+  main.forEach(o=>lg.push(o.r?chip(corDe(o.r,'rec'),o.r.nome):chip('','Escolha o recheio',1)));
+  frs.forEach(o=>lg.push(chip(corDe(o.r,'fruta'),o.r.nome)));
+  lg.push(cb?chip(corDe(cb,'cob'),'Cobertura: '+cb.nome):chip('','Sem cobertura',1));
+  if(cd)lg.push(chip('#8a5a3a','Calda: '+cd.nome));
+  $('leg').innerHTML=lg.join('');
+}
+const ro=new ResizeObserver(()=>draw());ro.observe(fig);
+
+/* eventos da calculadora */
+function applyMont(id){
+  if(id&&id.startsWith('meu:')){const b=BOLOS.find(x=>'meu:'+x.id===id);if(b){Object.assign(S,JSON.parse(JSON.stringify(b.st)),{mont:id,extras:[],mg:'0'});render();return}}
+  const m=MONT.find(x=>x.id===id);S.mont=id||'';
+  if(!m){S.extras=[];S.ref=null;S.recs.forEach(x=>{x.g=''});S.cobG='';S.caldaMl='';render();return}
+  const f=m.forma;Object.assign(S,{forma:f.forma,d:f.d,l:f.l||22,h:10,n:1,ref:f});
+  S.massa=m.massa||'';
+  S.recs=(m.recheios||[]).map(r=>({id:r.id,c:r.c,g:r.g||'',gf:f}));
+  S.cob=m.cobertura?.id||'';S.cobG=m.cobertura?.g||'';S.cobF=f;
+  if(m.calda){S.calda=m.calda.id||'';S.caldaMl=m.calda.ml||'';S.caldaF=f}else{S.calda='';S.caldaMl=''}
+  S.extras=[];render();
+}
+$('mont').onchange=e=>applyMont(e.target.value);
+/* bolos salvos pela aluna, guardados neste aparelho */
+const SVK=['forma','d','l','h','n','massa','recs','cob','cobG','cobF','calda','caldaMl','caldaF','ref','fat'];
+$('sv-open').onclick=()=>{const mb=BOLOS.find(b=>'meu:'+b.id===S.mont),mo=MONT.find(m=>m.id===S.mont);$('sv-nome').value=mb?mb.nome:(mo?mo.nome+' ':'')+formaTxt(T()).replace(/^[a-z]+ /,'');$('sv-box').hidden=false;$('sv-nome').focus();$('sv-nome').select()};
+$('sv-no').onclick=()=>{$('sv-box').hidden=true};
+$('sv-ok').onclick=()=>{const nome=$('sv-nome').value.trim();if(!nome){$('sv-nome').focus();return}
+  const st={};for(const k of SVK)st[k]=JSON.parse(JSON.stringify(S[k]??null));
+  let b=BOLOS.find(x=>x.nome.toLowerCase()===nome.toLowerCase());if(b)b.st=st;else{b={id:Date.now().toString(36),nome,st};BOLOS.push(b)}
+  BOLOS.sort((x,y)=>x.nome.localeCompare(y.nome,'pt'));save('cb_bolos',BOLOS);S.mont='meu:'+b.id;$('sv-box').hidden=true;render();toast('Bolo salvo em “Qual bolo?”')};
+$('mont-del').onclick=()=>{const b=$('mont-del');if(!b.classList.contains('armed')){b.classList.add('armed');b.textContent='Tocar de novo para excluir';setTimeout(()=>{b.classList.remove('armed');b.textContent='Excluir este bolo salvo'},4000);return}
+  BOLOS=BOLOS.filter(x=>'meu:'+x.id!==S.mont);save('cb_bolos',BOLOS);b.classList.remove('armed');b.textContent='Excluir este bolo salvo';S.mont='';render();toast('Bolo excluído')};
+$('fav').onclick=e=>{const b=e.target.closest('button');if(!b)return;const f=FAV[+b.dataset.i];S.forma=f.forma;S.d=f.d;if(f.l)S.l=f.l;render()};
+$('shape').onclick=e=>{const b=e.target.closest('button');if(b){S.forma=b.dataset.v;render()}};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){S.d=+b.dataset.s;render()}};
+const bind=(id,key)=>{$(id).addEventListener('change',e=>{S[key]=e.target.value;render()})};
+bind('d','d');bind('l','l');bind('h','h');bind('n','n');bind('mg','mg');bind('fat','fat');bind('massa','massa');bind('cob','cob');bind('calda','calda');
+$('cobg').addEventListener('change',e=>{S.cobG=e.target.value;S.cobF=T();render()});
+$('caldaml').addEventListener('change',e=>{S.caldaMl=e.target.value;S.caldaF=T();render()});
+$('recs').addEventListener('change',e=>{const i=+e.target.dataset.i,c=e.target.classList,x=S.recs[i];if(!x)return;
+  if(c.contains('rsel'))x.id=e.target.value;if(c.contains('rcam'))x.c=e.target.value;if(c.contains('rg')){x.g=e.target.value;x.gf=T()}render()});
+$('recs').addEventListener('click',e=>{const b=e.target.closest('.x');if(b){S.recs.splice(+b.dataset.i,1);render()}});
+$('addrec').onclick=()=>{S.recs.push({id:'',c:1,g:''});render()};
+$('addfr').onclick=()=>{const fr=byId('morangos')?'morangos':'';S.recs.push({id:fr,c:Math.max(1,Math.ceil(S.recs.filter(x=>byId(x.id)?.tipo!=='complemento').reduce((a,x)=>a+num(x.c,1),0)-0.01)||1),g:''});render()};
+$('ver').onclick=()=>$('res').scrollIntoView({behavior:'smooth',block:'start'});
+new IntersectionObserver(es=>{for(const e of es)$('ver').dataset.vis=e.isIntersecting?'1':'';verUp()}).observe($('res'));
+function verUp(){$('ver').hidden=!render.ok||$('ver').dataset.vis==='1'}
+const tab=v=>{$('v-calc').hidden=v!=='calc';$('v-rec').hidden=v!=='rec';$('tab-calc').setAttribute('aria-selected',v==='calc');$('tab-rec').setAttribute('aria-selected',v==='rec');if(v==='calc')render();else list()};
+$('tab-calc').onclick=()=>tab('calc');$('tab-rec').onclick=()=>tab('rec');
+
+/* leitor de ingredientes: entende xícaras, colheres, caixinhas e latas */
+const B='(?![a-zà-ú])';
+const R=s=>new RegExp(s,'i');
+const UN=[[R('^(kg|quilos?)'+B),'kg'],[R('^(g|gr|grs|gramas?)'+B),'g'],[R('^(ml|mililitros?)'+B),'ml'],[R('^(l|litros?)'+B),'l'],
+ [R('^x[ií]c(aras?)?\\.?(\\s*\\(?\\s*(de\\s+)?ch[aá]\\s*\\)?'+B+')?'),'xic'],
+ [R('^colher(es)?\\s*\\(?\\s*(de\\s+)?sopa\\)?'+B+'|^c\\.?s\\.?'+B),'cs'],[R('^colher(es)?\\s*\\(?\\s*(de\\s+)?ch[aá]\\)?'+B+'|^c\\.?c\\.?'+B),'cc'],
+ [R('^colher(es)?\\s*\\(?\\s*(de\\s+)?sobremesa\\)?'+B),'csb'],[R('^colher(es)?'+B),'cs'],[R('^copos?'+B),'copo'],
+ [R('^latas?'+B),'lata'],[R('^(caixinhas?|caixas?|cx)'+B),'cx'],[R('^pitadas?'+B),'pitada'],[R('^(unidades?|un|und)'+B),'un'],[R('^(pacotes?|embalagens?|potes?)'+B),'pct']];
+const DENS=[[/farinha de am[eê]ndoa/,100,'g'],[/farinha/,120,'g'],[/amido|maisena/,150,'g'],[/a[çc][uú]car mascavo|demerara/,160,'g'],[/a[çc][uú]car de confeiteiro|impalp/,120,'g'],[/a[çc][uú]car/,180,'g'],
+ [/leite em p[oó]|ninho/,90,'g'],[/cacau|chocolate em p[oó]|achocolatado/,90,'g'],[/manteiga|margarina/,200,'g'],[/[oó]leo/,240,'ml'],[/leite condensado/,300,'g'],[/creme de leite/,240,'g'],
+ [/leite de coco/,240,'ml'],[/doce de leite/,300,'g'],[/leite|[aá]gua|suco|caf[eé]|chantilly|vinagre|ess[eê]ncia|corante|rum|licor/,240,'ml'],[/coco/,80,'g'],[/fub[aá]/,140,'g'],[/aveia/,80,'g'],
+ [/nozes|castanha|am[eê]ndoa|avel[aã]|amendoim/,100,'g'],[/(^|\s)mel(\s|$)/,340,'g'],[/fermento/,192,'g'],[/bicarbonato/,230,'g'],[/(^|\s)sal(\s|$)/,288,'g'],[/canela/,110,'g'],[/granulado|confeito|granul[eé]/,150,'g'],[/chocolate/,150,'g']];
+const PKG=[[/leite condensado/,395,'g'],[/creme de leite/,200,'g'],[/doce de leite/,395,'g'],[/leite de coco/,200,'ml']];
+const WORDN={meia:.5,meio:.5,um:1,uma:1,dois:2,duas:2,'três':3,tres:3,quatro:4,cinco:5,seis:6,sete:7,oito:8,dez:10,doze:12};
+function readQty(s){
+  s=s.replace(/½/g,' 1/2').replace(/¼/g,' 1/4').replace(/¾/g,' 3/4').replace(/⅓/g,' 1/3').replace(/⅔/g,' 2/3').trim();
+  let m;
+  if(m=s.match(/^(\d{1,3}(?:\.\d{3})+)(?![\d,])/))return [+m[1].replace(/\./g,''),s.slice(m[0].length)];
+  if(m=s.match(/^(\d+)\s*\/\s*(\d+)/))return [m[1]/m[2],s.slice(m[0].length)];
+  if(m=s.match(/^(\d+(?:[.,]\d+)?)(?:\s+(?:e\s+)?(\d+)\/(\d+))?/))return [parseFloat(m[1].replace(',','.'))+(m[2]?m[2]/m[3]:0),s.slice(m[0].length)];
+  if(m=s.match(R('^('+Object.keys(WORDN).join('|')+')'+B)))return [WORDN[m[1].toLowerCase()],s.slice(m[0].length)];
+  return [null,s];
+}
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function parseLine(raw){
+  let ln=raw.trim().replace(/^[-•*·]\s*/,'').replace(/^\d+[.)]\s+(?=\D)/,'').trim();
+  if(!ln||/:$/.test(ln))return null;
+  if(/(a gosto|q\.?b\.?)$/i.test(ln))return {n:cap(ln.replace(/\s*(a gosto|q\.?b\.?)\s*$/i,'').replace(/^(de|do|da)\s+/i,'')),q:0,u:'a gosto',ok:true};
+  let [q,rest]=readQty(ln),pre='';
+  if(q==null){const m=ln.match(/^(.+?)\s*[:\-–]\s*(.+)$/);if(m){const r2=readQty(m[2]);if(r2[0]!=null){q=r2[0];rest=r2[1];pre=m[1]}}}
+  if(q==null){const m=ln.match(/^(.*?)(\d+(?:[.,]\d+)?)\s+(.+)$/);if(m){q=parseFloat(m[2].replace(',','.'));pre=m[1];rest=m[3]}}
+  if(q==null)return {n:cap(ln),q:0,u:'g',ok:false,nota:'Não achei a quantidade. Escreva o número, ex.: 200 g.'};
+  rest=rest.trim();let unit='';
+  for(const [re,u] of UN){const m=rest.match(re);if(m){unit=u;rest=rest.slice(m[0].length).trim();break}}
+  rest=rest.replace(/^(de|do|da|dos|das)\s+/i,'').replace(/^\((ch[aá]|sopa)\)\s*/i,'').trim();
+  let name=((pre?pre.trim()+' ':'')+rest).replace(/\s+/g,' ').trim()||'Ingrediente';name=cap(name);
+  const low=name.toLowerCase();
+  if(unit==='g'||unit==='ml')return {n:name,q,u:unit,ok:true};
+  if(unit==='kg')return {n:name,q:q*1000,u:'g',ok:true};
+  if(unit==='l')return {n:name,q:q*1000,u:'ml',ok:true};
+  if(unit==='pitada')return {n:name,q:q*.5,u:'g',ok:true,nota:'1 pitada ≈ 0,5 g'};
+  if(unit==='lata'||unit==='cx'||unit==='pct'){
+    if(unit==='lata'&&/creme de leite/.test(low))return {n:name,q:q*300,u:'g',ok:true,nota:'1 lata ≈ 300 g'};
+    const p=unit==='pct'?null:PKG.find(([re])=>re.test(low));
+    if(p)return {n:name,q:q*p[1],u:p[2],ok:true,nota:`1 ${unit==='lata'?'lata':'caixinha'} ≈ ${p[1]} ${p[2]}`};
+    return {n:name,q,u:'un',ok:true,av:true,nota:'Contado em unidades. Se souber o peso, escreva em gramas.'};
+  }
+  if(['xic','cs','cc','csb','copo'].includes(unit)){
+    const k={xic:1,copo:.8,cs:1/16,csb:1/24,cc:1/48}[unit];const d=DENS.find(([re])=>re.test(low));
+    const nm=(q>1?{xic:'xícaras',copo:'copos',cs:'colheres de sopa',csb:'colheres de sobremesa',cc:'colheres de chá'}:{xic:'xícara',copo:'copo',cs:'colher de sopa',csb:'colher de sobremesa',cc:'colher de chá'})[unit];
+    if(d){const v=Math.round(q*k*d[1]*10)/10;return {n:name,q:v,u:d[2],ok:true,nota:`${nf.format(q)} ${nm} ≈ ${nf.format(v)} ${d[2]}`}}
+    const v=Math.round(q*k*240);return {n:name,q:v,u:'ml',ok:true,av:true,nota:`${nf.format(q)} ${nm} ≈ ${v} ml (estimado, confira)`};
+  }
+  return {n:name,q,u:'un',ok:true};
+}
+const parseAll=txt=>txt.split('\n').map(parseLine).filter(Boolean);
+const ingTxt=ing=>ing.map(g=>g.u==='a gosto'?`${g.n} a gosto`:`${String(+(+g.q).toFixed(1)).replace('.',',')} ${g.u==='un'?'':g.u+' '}${g.n}`).join('\n');
+
+/* lista de receitas */
+function list(){
+  const qy=$('busca').value.trim().toLowerCase();
+  const f=arr=>arr.filter(r=>!qy||r.nome.toLowerCase().includes(qy));
+  const card=r=>{const mine=r.origem==='minha',lib=r.origem==='biblioteca';
+    return `<div class="item"><div><span class="tag t-${esc(r.tipo)}">${esc(TIPO[r.tipo]||'')}</span> <b>${esc(r.nome)}</b>
+      <div class="hint">Rende cerca de ${nf.format(Math.round(rendOf(r)))} ${r.tipo==='calda'?'ml':'g'} · ${r.ingredientes.length} ingredientes</div></div>
+      <div class="acts"><button class="btn alt sm" data-a="ver" data-id="${esc(r.id)}">Ver</button>
+      ${mine||(lib&&owner)?`<button class="btn alt sm" data-a="edit" data-id="${esc(r.id)}">Editar</button>`:''}
+      <button class="btn alt sm" data-a="dup" data-id="${esc(r.id)}">${mine?'Duplicar':'Copiar e adaptar'}</button>
+      ${mine&&owner&&db?`<button class="btn alt sm" data-a="pub" data-id="${esc(r.id)}">Pôr na biblioteca</button>`:''}
+      ${mine||(lib&&owner)?`<button class="btn del sm" data-a="del" data-id="${esc(r.id)}">Excluir</button>`:''}</div></div>`};
+  const order=['massa','recheio','cobertura','calda','complemento'];
+  const sort=a=>[...a].sort((x,y)=>order.indexOf(x.tipo)-order.indexOf(y.tipo)||x.nome.localeCompare(y.nome,'pt'));
+  const mine=f(MINE),lib=f(LIB);
+  $('lista').innerHTML=`<h3>Minhas receitas</h3>`+(mine.length?sort(mine).map(card).join(''):'<p class="hint">Nenhuma receita sua ainda. Toque em “Nova receita” e escreva os ingredientes em gramas.</p>')
+    +`<h3 style="margin-top:12px">Biblioteca</h3>`+(lib.length?sort(lib).map(card).join(''):'<p class="hint">A biblioteca ainda está vazia ou carregando.</p>');
+}
+$('busca').oninput=list;
+const ingTable=ing=>`<table>${ing.map(g=>`<tr><td>${esc(g.n)}</td><td class="q">${esc(fmtQ(+g.q,g.u))}</td></tr>`).join('')}</table>`;
+function showRec(r){
+  const v=$('viewer');v.hidden=false;$('editor').hidden=true;
+  v.innerHTML=`<div class="row" style="align-items:center"><h2 style="flex:3 1 200px">${esc(r.nome)}</h2><button class="btn alt sm" id="v-close" style="flex:0 0 auto">Fechar</button></div>
+   <p class="hint">${esc(TIPO[r.tipo]||'')} · rende cerca de ${nf.format(Math.round(rendOf(r)))} ${r.tipo==='calda'?'ml':'g'}</p>${(r.porForma||[]).length?`<p class="hint">Usa: ${r.porForma.map(e=>`${esc(formaTxt(e))} = ${nf.format(e.g)} ${r.tipo==='calda'?'ml':'g'}`).join(' · ')}</p>`:''}
+   ${ingTable(r.ingredientes)}
+   ${(r.tabela||[]).map(tb=>`<h3 style="margin-top:14px;font-size:16px">Versão para forma ${esc(formaTxt(tb))}</h3>${ingTable(tb.ingredientes)}`).join('')}
+   ${r.obs?`<p style="white-space:pre-line;margin-top:12px">${esc(r.obs)}</p>`:''}${r.nota?`<p class="hint warn">${esc(r.nota)}</p>`:''}`;
+  $('v-close').onclick=()=>{v.hidden=true};v.scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('lista').onclick=async e=>{
+  const b=e.target.closest('button');if(!b)return;const r=byId(b.dataset.id);if(!r)return;
+  if(b.dataset.a==='ver')showRec(r);
+  if(b.dataset.a==='edit')openEd(r);
+  if(b.dataset.a==='dup')openEd({...r,id:null,origem:'minha',nome:r.nome+(r.origem==='minha'?' (cópia)':'')});
+  if(b.dataset.a==='pub'){try{await db.doc('recipes/'+r.id).set(clean(r));toast('Publicada na biblioteca')}catch(err){toast('Não consegui publicar')}}
+  if(b.dataset.a==='del'){
+    if(!b.classList.contains('armed')){b.classList.add('armed');b.textContent='Confirmar exclusão';setTimeout(()=>{b.classList.remove('armed');b.textContent='Excluir'},4000);return}
+    try{if(r.origem==='biblioteca')await db.doc('recipes/'+r.id).delete();else await removeMine(r.id);toast('Receita excluída')}catch(err){toast('Não consegui excluir')}
+  }
+};
+
+/* editor */
+let ED=null;
+const clean=r=>{const o={nome:r.nome,tipo:r.tipo,rend:r.rend||0,ingredientes:r.ingredientes.map(g=>({n:g.n,q:+g.q,u:g.u})),obs:r.obs||''};if(r.tabela)o.tabela=r.tabela;if(r.nota)o.nota=r.nota;if(r.porCamada)o.porCamada=r.porCamada;if(r.porForma&&r.porForma.length)o.porForma=r.porForma;return o};
+function edRow(g){const d=document.createElement('div');d.className='erow';const u=g&&g.u&&g.u!=='g'?g.u:'g';d.dataset.u=u;
+  d.innerHTML=`<input class="en" placeholder="Ingrediente" aria-label="Ingrediente" value="${esc(g?g.n:'')}"><input class="eq" type="number" inputmode="decimal" min="0" step="1" placeholder="0" aria-label="Quantidade" value="${g&&u!=='a gosto'&&+g.q?+g.q:''}"><span class="u">${esc(u==='a gosto'?'':u)}</span><button class="x" type="button" aria-label="Tirar ingrediente">×</button>`;
+  $('e-rows').appendChild(d)}
+function edPrev(){
+  const P=[...$('e-rows').children].map(d=>{const n=d.querySelector('.en').value.trim(),q=num(d.querySelector('.eq').value,0),u=d.dataset.u;return n?{n,q,u,ok:q>0||u==='a gosto'}:null}).filter(Boolean);ED.parsed=P;
+  for(const d of $('e-rows').children){const n=d.querySelector('.en').value.trim(),q=num(d.querySelector('.eq').value,0);d.querySelector('.eq').classList.toggle('bad',!!n&&!(q>0)&&d.dataset.u!=='a gosto')}
+  const s=P.reduce((a,p)=>a+(p.u==='g'||p.u==='ml'?p.q:0),0);
+
+}
+const PFF=[{forma:'redonda',d:20,t:'Redonda 20 cm'},{forma:'redonda',d:25,t:'Redonda 25 cm'},{forma:'retangular',d:30,l:22,t:'30 × 22 cm'},{forma:'quadrada',d:30,t:'30 × 30 cm'}];
+const PFU={massa:['de massa crua','g'],recheio:['em cada camada','g'],complemento:['em cada camada','g'],cobertura:['de cobertura no bolo todo','g'],calda:['em cada disco de massa','ml']};
+function pfDraw(){const [txt,u]=PFU[ED.tipo]||PFU.recheio;$('pf-t').textContent=`5. Quanto você usa ${txt}, em cada forma`;
+  const cur=[...$('pf-rows').querySelectorAll('input')].map(i=>i.value);const L=ED.porForma||[];
+  $('pf-rows').innerHTML=PFF.map((f,i)=>{const e=L.find(e=>same(e,f));const v=cur.length?cur[i]:(e?e.g:'');return `<div class="erow" style="grid-template-columns:minmax(0,1fr) 96px 26px"><span style="font-weight:700">${esc(f.t)}</span><input class="pfg" type="number" inputmode="decimal" min="0" step="10" placeholder="–" value="${esc(v)}" aria-label="${esc(f.t)}"><span class="u">${u}</span></div>`}).join('')}
+function setTipo(t){ED.tipo=t;for(const b of $('e-tipo').children)b.setAttribute('aria-pressed',b.dataset.v===t);if($('pf-rows'))pfDraw()}
+function openEd(r){
+  ED=JSON.parse(JSON.stringify(r||{id:null,nome:'',tipo:'massa',rend:0,ingredientes:[],obs:''}));
+  $('viewer').hidden=true;$('editor').hidden=false;$('ed-t').textContent=ED.id?'Editar receita':'Nova receita';
+  $('pf-rows').innerHTML='';$('e-nome').value=ED.nome;setTipo(ED.tipo);$('e-rows').innerHTML='';(ED.ingredientes.length?ED.ingredientes:[null,null,null]).forEach(edRow);$('e-rend').value=ED.rend||'';$('e-obs').value=ED.obs||'';$('e-msg').textContent='';
+  edPrev();$('editor').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('novo').onclick=()=>openEd();
+$('e-cancel').onclick=()=>{$('editor').hidden=true};
+$('e-tipo').onclick=e=>{const b=e.target.closest('button');if(b)setTipo(b.dataset.v)};
+$('e-rows').addEventListener('input',()=>{clearTimeout(edPrev.t);edPrev.t=setTimeout(edPrev,250)});
+$('e-rows').addEventListener('click',e=>{const b=e.target.closest('.x');if(b){b.parentElement.remove();edPrev()}});
+$('e-rend').addEventListener('input',()=>$('e-rend').classList.remove('bad'));
+$('e-add').onclick=()=>{edRow(null);$('e-rows').lastElementChild.querySelector('.en').focus()};
+$('e-save').onclick=async()=>{
+  edPrev();const P=ED.parsed,nome=$('e-nome').value.trim();
+  if(!nome){$('e-msg').textContent='Dê um nome para a receita.';return}
+  if(!P.length){$('e-msg').textContent='Escreva pelo menos um ingrediente.';return}
+  if(P.some(p=>!p.ok)){$('e-msg').textContent='Falta a quantidade em gramas nas linhas marcadas em vermelho.';return}
+  if(!(num($('e-rend').value,0)>0)){$('e-msg').textContent='Escreva o rendimento da receita pronta, em gramas.';$('e-rend').classList.add('bad');$('e-rend').focus();return}$('e-rend').classList.remove('bad');
+  const pf=[...$('pf-rows').querySelectorAll('.pfg')].map((i,k)=>({...PFF[k],g:num(i.value,0)})).filter(e=>e.g>0).map(({t,...e})=>e);
+  const r={...ED,porForma:pf,nome,rend:num($('e-rend').value,0),ingredientes:P.map(p=>({n:p.n,q:p.q,u:p.u})),obs:$('e-obs').value.trim()};
+  delete r.parsed;if(!r.id)r.id='r'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  $('e-save').disabled=true;
+  try{if(r.origem==='biblioteca')await db.doc('recipes/'+r.id).set(clean(r));else await putMine(r);$('editor').hidden=true;toast('Receita salva')}catch(err){$('e-msg').textContent='Não consegui salvar. Tente de novo.'}
+  $('e-save').disabled=false;
+};
+
+/* armazenamento */
+async function putMine(r){
+  if(db)return db.collection('data/users/'+uid).doc(r.id).set(clean(r));
+  MINE=[...MINE.filter(m=>m.id!==r.id),{...clean(r),id:r.id,origem:'minha'}];save('cb_minhas2',MINE.map(m=>({...clean(m),id:m.id})));list();
+}
+async function removeMine(id){
+  if(db)return db.collection('data/users/'+uid).doc(id).delete();
+  MINE=MINE.filter(m=>m.id!==id);save('cb_minhas2',MINE.map(m=>({...clean(m),id:m.id})));list();
+}
+const refresh=()=>{if(!$('v-rec').hidden)list();else render()};
+const valid=r=>r&&typeof r.nome==='string'&&TIPO[r.tipo]&&Array.isArray(r.ingredientes);
+async function boot(){
+  const use=window.claude?.use;
+  const timer=setTimeout(()=>{if(!db)$('status').textContent='Não consegui conectar à sua conta. Suas receitas ficam salvas só neste aparelho.'},10000);
+  try{const [d,u]=use?await Promise.all([window.claude.use('db'),window.claude.use('user')]):[null,null];
+    if(d&&u){uid=await u.id();owner=(await u.isOwner())??false;db=d}}catch(e){db=null}
+  if(!db){clearTimeout(timer);MINE=load('cb_minhas2',[]).filter(valid).map(r=>({...r,origem:'minha'}));$('status').textContent='Suas receitas ficam salvas neste aparelho. Use “Salvar cópia” de vez em quando para não perder nada.';refresh();return}
+  let got=0;const done=()=>{if(++got>=3){clearTimeout(timer);$('status').textContent='Suas receitas ficam salvas na sua conta e aparecem em qualquer aparelho.'}};
+  db.collection('recipes').onSnapshot(s=>{LIB=s.docs.map(x=>({...x.data(),id:x.id,origem:'biblioteca'})).filter(valid);done();refresh()},()=>done());
+  db.collection('montagens').onSnapshot(s=>{MONT=s.docs.map(x=>({...x.data(),id:x.id})).filter(m=>m&&m.nome&&m.forma).sort((a,b)=>a.nome.localeCompare(b.nome,'pt'));done();refresh()},()=>done());
+  db.collection('data/users/'+uid).onSnapshot(s=>{MINE=s.docs.map(x=>({...x.data(),id:x.id,origem:'minha'})).filter(valid);done();refresh()},()=>{$('status').textContent='Não consegui carregar suas receitas agora.'});
+}
+/* capa de abertura com a marca */
+{const c=$('capa');$('capa-lg').src=document.querySelector('#logo img').src;$('capa-ft').src=document.querySelector('#empty img').src;
+ const fecha=()=>{c.classList.add('sai');setTimeout(()=>c.remove(),600)};c.onclick=fecha;setTimeout(fecha,1600)}
+LIB=[{"id": "abacaxi-calda", "ingredientes": [{"n": "Abacaxi picado em cubinhos", "q": 800, "u": "g"}, {"n": "Açúcar refinado", "q": 160, "u": "g"}, {"n": "Água filtrada", "q": 500, "u": "ml"}], "nome": "Abacaxi em Calda", "obs": "Leve ao fogo até secar a água e caramelizar. Para mais calda, desligue antes.", "porCamada": 500, "rend": 550, "tipo": "complemento", "origem": "biblioteca"}, {"id": "ameixa-calda", "ingredientes": [{"n": "Ameixas secas sem caroço", "q": 1000, "u": "g"}, {"n": "Água filtrada", "q": 500, "u": "ml"}, {"n": "Açúcar (opcional)", "q": 50, "u": "g"}], "nome": "Ameixa em Calda", "obs": "Cozinhe em fogo médio-baixo de 20 a 40 minutos, até as ameixas ficarem macias e o líquido virar calda. Esfrie e guarde na geladeira.", "porCamada": 400, "rend": 1000, "tipo": "complemento", "origem": "biblioteca"}, {"id": "brigadeiro-doce-leite", "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto (descansado 6 h)", "q": 750, "u": "g"}, {"n": "Doce de leite ponto firme", "q": 600, "u": "g"}], "nome": "Brigadeiro de Doce de Leite", "obs": "Misture com fouet ou espátula até ficar homogêneo. Doce de leite em temperatura ambiente. Se precisar, 30 minutos de geladeira para firmar.", "rend": 1350, "tipo": "recheio", "origem": "biblioteca"}, {"id": "brigadeiro-maracuja", "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto (descansado 6 h)", "q": 1200, "u": "g"}, {"n": "Redução de maracujá (fria)", "q": 120, "u": "g"}], "nome": "Brigadeiro de Maracujá", "obs": "Misture os dois em uma vasilha. A redução de maracujá precisa estar fria.", "rend": 1250, "tipo": "recheio", "origem": "biblioteca"}, {"id": "brigadeiro-ninho", "ingredientes": [{"n": "Leite condensado integral (8% de gordura)", "q": 790, "u": "g"}, {"n": "Creme de leite (20% de gordura)", "q": 800, "u": "g"}, {"n": "Leite Ninho em pó instantâneo", "q": 100, "u": "g"}], "nome": "Brigadeiro de Leite Ninho", "obs": "Fogo médio para alto, nunca baixo (fogo baixo amarela o recheio). Panela de fundo grosso e alta, espátula firme. Tempo de preparo: 15 a 20 minutos.\nReceita: 2 caixinhas de leite condensado, 4 caixinhas de creme de leite e 100 g de Ninho.", "rend": 1200, "tipo": "recheio", "origem": "biblioteca"}, {"id": "brigadeiro-ninho-semi", "ingredientes": [{"n": "Leite condensado semidesnatado (4% de gordura)", "q": 790, "u": "g"}, {"n": "Creme de leite (15% de gordura)", "q": 800, "u": "g"}, {"n": "Leite Ninho em pó instantâneo", "q": 100, "u": "g"}, {"n": "Margarina 80% lipídio", "q": 80, "u": "g"}], "nome": "Brigadeiro de Ninho (leite condensado semidesnatado)", "obs": "Para um recheio mais branquinho, adicione uma pequena quantidade de dióxido de titânio de grau alimentício durante o preparo.", "rend": 1200, "tipo": "recheio", "origem": "biblioteca"}, {"id": "brigadeiro-trufado", "ingredientes": [{"n": "Leite condensado", "q": 395, "u": "g"}, {"n": "Cacau 100%", "q": 30, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 400, "u": "g"}, {"n": "Chocolate blend ou meio amargo", "q": 100, "u": "g"}], "nome": "Brigadeiro Trufado", "obs": "1 caixinha de leite condensado, 2 caixinhas de creme de leite.", "rend": 850, "tipo": "recheio", "origem": "biblioteca"}, {"id": "calda-chocolate", "ingredientes": [{"n": "Água filtrada morna", "q": 500, "u": "ml"}, {"n": "Leite condensado", "q": 250, "u": "ml"}, {"n": "Cacau em pó 100%", "q": 30, "u": "g"}], "nome": "Calda de Chocolate para Umedecer", "obs": "Faça uma pasta do cacau com um pouco da água morna, junte o resto da água e o leite condensado. Esfrie antes de usar.", "rend": 780, "tipo": "calda", "origem": "biblioteca"}, {"id": "calda-ninho", "ingredientes": [{"n": "Água filtrada morna", "q": 500, "u": "ml"}, {"n": "Leite condensado", "q": 250, "u": "ml"}, {"n": "Leite Ninho instantâneo", "q": 50, "u": "g"}], "nome": "Calda de Leite Ninho para Umedecer", "obs": "Dissolva o Ninho no leite condensado com fuê, depois junte a água morna. Espere esfriar. Validade: até 5 dias na geladeira.", "rend": 800, "tipo": "calda", "origem": "biblioteca"}, {"id": "chantilly-chocolate", "ingredientes": [{"n": "Chantilly bem gelado", "q": 500, "u": "ml"}, {"n": "Cacau em pó 100%", "q": 30, "u": "g"}, {"n": "Leite condensado gelado (para hidratar)", "q": 0, "u": "a gosto"}], "nome": "Chantininho de Chocolate", "nota": "A apostila não diz o rendimento. O app usa a soma dos ingredientes (cerca de 530 g).", "obs": "Misture o cacau ao chantilly gelado antes de bater. Bata até o ponto de buraco e hidrate aos poucos com leite condensado gelado.", "rend": 0, "tipo": "cobertura", "origem": "biblioteca"}, {"id": "chantininho", "ingredientes": [{"n": "Chantilly bem gelado", "q": 500, "u": "ml"}, {"n": "Leite em pó (Ninho)", "q": 50, "u": "g"}, {"n": "Leite condensado gelado (para hidratar)", "q": 0, "u": "a gosto"}], "nome": "Chantininho", "nota": "A apostila não diz o rendimento. O app usa a soma dos ingredientes (cerca de 550 g).", "obs": "Misture o leite em pó no chantilly gelado. Bata começando em velocidade baixa e aumente aos poucos até o ponto de buraco. Hidrate aos poucos com leite condensado gelado. Não congele.", "rend": 0, "tipo": "cobertura", "origem": "biblioteca"}, {"id": "chiffon-branca", "ingredientes": [{"n": "Ovos (8 ovos)", "q": 400, "u": "g"}, {"n": "Açúcar", "q": 320, "u": "g"}, {"n": "Farinha de trigo peneirada", "q": 360, "u": "g"}, {"n": "Leite integral", "q": 150, "u": "ml"}, {"n": "Óleo", "q": 150, "u": "ml"}, {"n": "Fermento químico em pó", "q": 20, "u": "g"}], "nome": "Massa Chiffon Branca", "obs": "1. Na batedeira, bata os ovos com o açúcar em velocidade alta por 10 minutos, até o ponto de fita.\n2. Velocidade mínima: junte o leite e o óleo, só até incorporar.\n3. Desligue e acrescente a farinha peneirada aos poucos, com fouet ou espátula, de baixo para cima.\n4. O fermento entra por último.\n5. Forno pré-aquecido a 180 °C. Não abra antes dos primeiros 30 minutos.\nUnte só o fundo da forma. Forma 25 cm: 1.400 g de massa crua, cerca de 9 cm depois de assada. Forma 30 x 30 x 10: 2.600 g. Pode dividir em 2 formas de 25 x 5 cm.", "rend": 1400, "tabela": [{"d": 25, "forma": "redonda", "ingredientes": [{"n": "Ovos (8 ovos)", "q": 400, "u": "g"}, {"n": "Açúcar", "q": 320, "u": "g"}, {"n": "Farinha de trigo peneirada", "q": 360, "u": "g"}, {"n": "Leite integral", "q": 150, "u": "ml"}, {"n": "Óleo", "q": 150, "u": "ml"}, {"n": "Fermento químico em pó", "q": 20, "u": "g"}], "rend": 1400}, {"d": 30, "forma": "quadrada", "ingredientes": [{"n": "Ovos (15 ovos)", "q": 750, "u": "g"}, {"n": "Açúcar", "q": 590, "u": "g"}, {"n": "Farinha de trigo peneirada", "q": 660, "u": "g"}, {"n": "Leite integral", "q": 275, "u": "ml"}, {"n": "Óleo", "q": 275, "u": "ml"}, {"n": "Fermento químico em pó", "q": 35, "u": "g"}], "rend": 2600}], "tipo": "massa", "origem": "biblioteca"}, {"id": "chiffon-chocolate", "ingredientes": [{"n": "Ovos (8 ovos)", "q": 400, "u": "g"}, {"n": "Açúcar", "q": 320, "u": "g"}, {"n": "Farinha de trigo peneirada", "q": 320, "u": "g"}, {"n": "Leite morno", "q": 180, "u": "ml"}, {"n": "Óleo", "q": 180, "u": "ml"}, {"n": "Cacau 100%", "q": 80, "u": "g"}, {"n": "Fermento químico em pó", "q": 20, "u": "g"}, {"n": "Bicarbonato de sódio", "q": 5, "u": "g"}], "nome": "Massa Chiffon de Chocolate", "obs": "1. Bata os ovos com o açúcar em velocidade alta por cerca de 10 minutos, até o ponto de fita.\n2. Velocidade mínima: junte o leite morno e o óleo, só até incorporar.\n3. Misture a farinha e o cacau, peneire e acrescente aos poucos com fouet ou espátula.\n4. Fermento e bicarbonato por último.\n5. Forno a 180 °C por cerca de 40 minutos. Não abra antes dos primeiros 30 minutos.\nForma 25 cm: 1.600 g de massa crua, 8,5 a 9 cm assada, ideal para 3 discos. Forma 30 x 30 x 10: 3.000 g. Pode dividir em 2 formas de 25 x 5 cm.", "rend": 1600, "tabela": [{"d": 25, "forma": "redonda", "ingredientes": [{"n": "Ovos (8 ovos)", "q": 400, "u": "g"}, {"n": "Açúcar", "q": 320, "u": "g"}, {"n": "Farinha de trigo peneirada", "q": 320, "u": "g"}, {"n": "Leite morno", "q": 180, "u": "ml"}, {"n": "Óleo", "q": 180, "u": "ml"}, {"n": "Cacau 100%", "q": 80, "u": "g"}, {"n": "Fermento químico em pó", "q": 20, "u": "g"}, {"n": "Bicarbonato de sódio", "q": 5, "u": "g"}], "rend": 1600}, {"d": 30, "forma": "quadrada", "ingredientes": [{"n": "Ovos (15 ovos)", "q": 750, "u": "g"}, {"n": "Açúcar", "q": 590, "u": "g"}, {"n": "Farinha de trigo peneirada", "q": 590, "u": "g"}, {"n": "Leite morno", "q": 330, "u": "ml"}, {"n": "Óleo", "q": 330, "u": "ml"}, {"n": "Cacau 100%", "q": 150, "u": "g"}, {"n": "Fermento químico em pó", "q": 37, "u": "g"}, {"n": "Bicarbonato de sódio", "q": 8, "u": "g"}], "rend": 3000}], "tipo": "massa", "origem": "biblioteca"}, {"id": "choconozes", "ingredientes": [{"n": "Doce de leite bem firme", "q": 800, "u": "g"}, {"n": "Creme de leite bem gelado", "q": 200, "u": "g"}, {"n": "Cacau em pó 100%", "q": 10, "u": "g"}, {"n": "Nozes picadas", "q": 200, "u": "g"}], "nome": "Recheio Choconozes", "obs": "Na batedeira, misture o doce de leite, o creme de leite e o cacau. Por último, as nozes (de preferência levemente torradas e frias).", "rend": 1100, "tipo": "recheio", "origem": "biblioteca"}, {"id": "cobertura-chocolate-cozida", "ingredientes": [{"n": "Leite condensado", "q": 395, "u": "g"}, {"n": "Cacau em pó 100%", "q": 30, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 400, "u": "g"}, {"n": "Leite integral", "q": 400, "u": "ml"}, {"n": "Chocolate blend ou ao leite", "q": 200, "u": "g"}], "nome": "Cobertura de Chocolate Cozida para Fatias", "nota": "A apostila não diz o rendimento. O app usa a soma dos ingredientes.", "obs": "Tudo em temperatura ambiente. Misture bem antes do fogo. Fogo baixo, mexendo; quando ferver, conte 1 minuto e desligue. Plástico em contato.", "rend": 0, "tipo": "cobertura", "origem": "biblioteca"}, {"id": "cobertura-ninho-cozida", "ingredientes": [{"n": "Leite condensado", "q": 395, "u": "g"}, {"n": "Leite Ninho instantâneo", "q": 100, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 400, "u": "ml"}, {"n": "Leite integral", "q": 400, "u": "ml"}], "nome": "Cobertura de Leite Ninho Cozida", "obs": "Tudo em temperatura ambiente. Misture com fuê antes de ir ao fogo. Fogo baixo, mexendo; quando ferver, conte 1 minuto e desligue. Plástico em contato. Engrossa depois de 4 horas: aqueça de 30 em 30 segundos para voltar a ficar cremosa.", "rend": 1100, "tipo": "cobertura", "origem": "biblioteca"}, {"id": "cobertura-ninho-sem-fogo", "ingredientes": [{"n": "Creme de leite 20% de gordura, bem gelado", "q": 600, "u": "g"}, {"n": "Leite condensado integral, bem gelado", "q": 1185, "u": "g"}, {"n": "Leite Ninho", "q": 400, "u": "g"}], "nome": "Cobertura de Ninho Sem Fogo", "obs": "Na batedeira. Adicione o Ninho aos poucos para não empelotar. Depois de pronta, 30 minutos de geladeira deixa mais cremosa.\n3 caixas de creme de leite e 3 latas de leite condensado.", "rend": 2200, "tipo": "cobertura", "origem": "biblioteca"}, {"id": "creme-coco", "ingredientes": [{"n": "Creme de leite", "q": 400, "u": "g"}, {"n": "Leite condensado", "q": 790, "u": "g"}, {"n": "Coco em flocos sem açúcar", "q": 100, "u": "g"}, {"n": "Leite de coco", "q": 200, "u": "ml"}], "nome": "Recheio Creme de Coco", "obs": "1. Coloque tudo na panela de fundo grosso.\n2. Fogo médio, mexendo sempre com espátula firme.\n3. Ponto de escrever: o desenho feito com a espátula não se desfaz rápido.\n4. Deixe esfriar antes de usar.", "rend": 1200, "tipo": "recheio", "origem": "biblioteca"}, {"id": "ferrero", "ingredientes": [{"n": "Chocolate meio amargo", "q": 400, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 400, "u": "ml"}, {"n": "Nutella", "q": 250, "u": "g"}, {"n": "Castanhas ou avelãs trituradas", "q": 150, "u": "g"}], "nome": "Recheio Ferrero Rocher", "obs": "1. Derreta o chocolate de 30 em 30 segundos.\n2. Acrescente o creme de leite e misture com fouet.\n3. Aqueça a Nutella 30 segundos e junte.\n4. As castanhas entram só na hora da montagem, para ficarem crocantes.", "rend": 1200, "tipo": "recheio", "origem": "biblioteca"}, {"id": "ganache-drip", "ingredientes": [{"n": "Chocolate blend ou ao leite", "q": 400, "u": "g"}, {"n": "Creme de leite", "q": 200, "u": "g"}], "nome": "Calda de Chocolate (ganache para drip cake)", "obs": "Derreta o chocolate de 30 em 30 segundos, junte o creme de leite e misture até ficar brilhante.", "rend": 600, "tipo": "complemento", "origem": "biblioteca"}, {"id": "ganache-sem-fogo", "ingredientes": [{"n": "Chocolate ao leite", "q": 400, "u": "g"}, {"n": "Creme de leite", "q": 400, "u": "ml"}, {"n": "Manteiga sem sal", "q": 100, "u": "g"}], "nome": "Cobertura de Chocolate Sem Fogo (ganache)", "obs": "Derreta o chocolate de 30 em 30 segundos, junte a manteiga, depois o creme de leite, misturando até brilhar. Só com chocolate nobre, não cobertura fracionada.", "rend": 900, "tipo": "cobertura", "origem": "biblioteca"}, {"id": "geleia-amora", "ingredientes": [{"n": "Amora congelada", "q": 1000, "u": "g"}, {"n": "Limão (suco)", "q": 1, "u": "un"}, {"n": "Açúcar", "q": 50, "u": "g"}], "nome": "Geleia de Amora", "obs": "Junte tudo na panela, fogo médio, até ferver e engrossar (15 a 20 minutos). Esfrie antes de usar.", "porCamada": 400, "rend": 750, "tipo": "complemento", "origem": "biblioteca"}, {"id": "geleia-frutas-vermelhas", "ingredientes": [{"n": "Mix de frutas vermelhas congeladas", "q": 1000, "u": "g"}, {"n": "Limão (suco)", "q": 1, "u": "un"}, {"n": "Açúcar refinado", "q": 50, "u": "g"}], "nome": "Geleia de Frutas Vermelhas", "obs": "Junte tudo na panela, fogo médio, mexendo de vez em quando até ferver e engrossar (15 a 20 minutos). Esfrie antes de usar.", "porCamada": 400, "rend": 750, "tipo": "complemento", "origem": "biblioteca"}, {"id": "kinder-bueno", "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto (descansado 6 h)", "q": 1000, "u": "g"}, {"n": "Kinder Bueno branco (embalagens de 39 g)", "q": 156, "u": "g"}], "nome": "Recheio Kinder Bueno", "obs": "Triture o Kinder Bueno no mixer até virar pasta e misture ao brigadeiro branco já frio (descansado no mínimo 6 horas na geladeira).", "rend": 1150, "tipo": "recheio", "tabela": [{"forma": "redonda", "d": 25, "rend": 2000, "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto (descansado 6 h)", "q": 2000, "u": "g"}, {"n": "Kinder Bueno branco (embalagens de 39 g)", "q": 312, "u": "g"}]}, {"forma": "retangular", "d": 30, "l": 22, "rend": 2600, "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto (descansado 6 h)", "q": 2600, "u": "g"}, {"n": "Kinder Bueno branco (embalagens de 39 g)", "q": 390, "u": "g"}]}, {"forma": "quadrada", "d": 30, "rend": 3000, "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto (descansado 6 h)", "q": 3000, "u": "g"}, {"n": "Kinder Bueno branco (embalagens de 39 g)", "q": 468, "u": "g"}]}], "nota": "Quantidades da tabela do e-book: o brigadeiro pronto é todo o recheio da camada, e o Kinder entra por cima (8 embalagens na forma de 25 cm).", "origem": "biblioteca"}, {"id": "limao-mirtilo", "ingredientes": [{"n": "Ovos", "q": 230, "u": "g"}, {"n": "Açúcar refinado", "q": 160, "u": "g"}, {"n": "Óleo vegetal", "q": 100, "u": "ml"}, {"n": "Leite integral", "q": 50, "u": "ml"}, {"n": "Suco de limão", "q": 50, "u": "ml"}, {"n": "Raspas de limão siciliano (ou taiti)", "q": 1, "u": "un"}, {"n": "Farinha de trigo", "q": 200, "u": "g"}, {"n": "Fermento em pó", "q": 15, "u": "g"}, {"n": "Mirtilos", "q": 100, "u": "g"}], "nome": "Massa de Limão com Mirtilo", "nota": "A apostila diz que esta receita é para forma de 25 cm, feita 3 vezes (3 discos). O app calcula pela tabela de massa da forma; confira se o resultado bate com o que você faz.", "obs": "1. Bata os ovos com o açúcar por cerca de 10 minutos, até o ponto de fita.\n2. Em velocidade baixa, junte o óleo, o leite e o suco de limão.\n3. Desligue e incorpore a farinha, as raspas e o fermento com fouet ou espátula.\n4. Por último, os mirtilos.\n5. Forno 180 °C (160 °C elétrico). Asse em 3 formas para os mirtilos não afundarem, cerca de 30 minutos.", "rend": 780, "tipo": "massa", "origem": "biblioteca"}, {"id": "matilda", "ingredientes": [{"n": "Chocolate meio amargo", "q": 1000, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 600, "u": "g"}, {"n": "Manteiga sem sal", "q": 50, "u": "g"}], "nome": "Recheio Bolo Matilda", "obs": "1. Derreta o chocolate de 30 em 30 segundos no micro-ondas.\n2. Adicione a manteiga e misture com fuê até ficar homogêneo.\n3. Acrescente o creme de leite em temperatura ambiente. Se quiser mais lisinho, bata 1 minuto com mixer.\nCubra com plástico em contato e deixe descansar 6 horas em temperatura ambiente.\nUse chocolate meio amargo de verdade, não cobertura. Rende para rechear e cobrir um bolo de 20 cm.", "rend": 0, "tipo": "recheio", "origem": "biblioteca"}, {"id": "morangos", "ingredientes": [{"n": "Morangos picados", "q": 1000, "u": "g"}], "nome": "Morangos picados (recheio)", "obs": "Na forma de 25 cm vão 400 g de morango picado em cada camada, junto com o recheio.", "porCamada": 400, "rend": 1000, "tipo": "complemento", "origem": "biblioteca"}, {"id": "mousse-maracuja", "ingredientes": [{"n": "Brigadeiro de maracujá pronto", "q": 1250, "u": "g"}, {"n": "Chantilly bem gelado", "q": 200, "u": "ml"}], "nome": "Mousse de Maracujá", "nota": "Rendimento estimado a partir da tabela da apostila (cerca de 1.430 g).", "obs": "Bata o chantilly até ponto firme e incorpore aos poucos no brigadeiro de maracujá, delicadamente.", "rend": 1430, "tipo": "recheio", "origem": "biblioteca"}, {"id": "mousse-ninho", "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto", "q": 1200, "u": "g"}, {"n": "Chantilly bem gelado", "q": 200, "u": "ml"}], "nome": "Mousse de Ninho", "obs": "Bata o chantilly bem gelado até o ponto. Em velocidade baixa, adicione aos poucos o brigadeiro de Ninho pronto até virar uma mousse homogênea.", "rend": 1300, "tipo": "recheio", "tabela": [{"forma": "redonda", "d": 25, "rend": 2000, "ingredientes": [{"n": "Brigadeiro de Leite Ninho pronto", "q": 1700, "u": "g"}, {"n": "Chantilly bem gelado", "q": 300, "u": "ml"}]}], "origem": "biblioteca"}, {"id": "red-velvet", "ingredientes": [{"n": "Ovos (cerca de 5 ovos)", "q": 225, "u": "g"}, {"n": "Farinha de trigo", "q": 180, "u": "g"}, {"n": "Açúcar refinado", "q": 150, "u": "g"}, {"n": "Cacau em pó", "q": 10, "u": "g"}, {"n": "Leite integral", "q": 100, "u": "ml"}, {"n": "Óleo", "q": 30, "u": "ml"}, {"n": "Vinagre", "q": 10, "u": "ml"}, {"n": "Fermento", "q": 15, "u": "g"}, {"n": "Corante vermelho", "q": 20, "u": "ml"}], "nome": "Massa Red Velvet", "obs": "1. Bata os ovos com o açúcar até dobrar de volume (ponto de fita).\n2. Buttermilk: misture o vinagre com o leite e deixe 10 minutos.\n3. Junte o óleo e bata só para misturar.\n4. Misture o cacau com a farinha.\n5. Em velocidade baixa, intercale farinha com cacau e o buttermilk.\n6. Adicione o corante e misture delicadamente.\n7. Fermento por último.\nReceita base: forma 20 cm. Dobrada: forma 25 x 10 cm. Tripla: forma 30 x 30 x 10 cm.", "rend": 0, "tabela": [{"d": 20, "forma": "redonda", "ingredientes": [{"n": "Ovos (cerca de 5 ovos)", "q": 225, "u": "g"}, {"n": "Farinha de trigo", "q": 180, "u": "g"}, {"n": "Açúcar refinado", "q": 150, "u": "g"}, {"n": "Cacau em pó", "q": 10, "u": "g"}, {"n": "Leite integral", "q": 100, "u": "ml"}, {"n": "Óleo", "q": 30, "u": "ml"}, {"n": "Vinagre", "q": 10, "u": "ml"}, {"n": "Fermento", "q": 15, "u": "g"}, {"n": "Corante vermelho", "q": 20, "u": "ml"}], "rend": 740}, {"d": 25, "forma": "redonda", "ingredientes": [{"n": "Ovos (cerca de 10 ovos)", "q": 450, "u": "g"}, {"n": "Farinha de trigo", "q": 360, "u": "g"}, {"n": "Açúcar refinado", "q": 300, "u": "g"}, {"n": "Cacau em pó", "q": 20, "u": "g"}, {"n": "Leite integral", "q": 200, "u": "ml"}, {"n": "Óleo", "q": 60, "u": "ml"}, {"n": "Vinagre", "q": 20, "u": "ml"}, {"n": "Fermento", "q": 30, "u": "g"}, {"n": "Corante vermelho", "q": 40, "u": "ml"}], "rend": 1480}, {"d": 30, "forma": "quadrada", "ingredientes": [{"n": "Ovos (cerca de 15 ovos)", "q": 675, "u": "g"}, {"n": "Farinha de trigo", "q": 540, "u": "g"}, {"n": "Açúcar refinado", "q": 450, "u": "g"}, {"n": "Cacau em pó", "q": 30, "u": "g"}, {"n": "Leite integral", "q": 300, "u": "ml"}, {"n": "Óleo", "q": 90, "u": "ml"}, {"n": "Vinagre", "q": 30, "u": "ml"}, {"n": "Fermento", "q": 45, "u": "g"}, {"n": "Corante vermelho", "q": 60, "u": "ml"}], "rend": 2220}], "tipo": "massa", "origem": "biblioteca"}, {"id": "reducao-maracuja", "ingredientes": [{"n": "Polpa de maracujá", "q": 1000, "u": "g"}], "nome": "Redução de Polpa de Maracujá", "nota": "A apostila não diz quanto rende a redução pronta. O app usa o peso da polpa.", "obs": "Bata a polpa (coe se quiser mais lisa). Leve ao fogo médio em panela de fundo grosso, mexendo, até virar uma pasta espessa.", "rend": 0, "tipo": "complemento", "origem": "biblioteca"}, {"id": "trufa-maracuja", "ingredientes": [{"n": "Chocolate branco nobre", "q": 800, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 200, "u": "ml"}, {"n": "Polpa de maracujá batida", "q": 150, "u": "g"}, {"n": "Suco concentrado de maracujá", "q": 150, "u": "ml"}], "nome": "Trufa de Maracujá", "obs": "1. Derreta o chocolate branco de 30 em 30 segundos.\n2. Os outros ingredientes em temperatura ambiente.\n3. Misture com fouet até incorporar.\n4. Descanse cerca de 6 horas em temperatura ambiente antes de usar.", "rend": 1250, "tipo": "recheio", "origem": "biblioteca"}, {"id": "trufado-limao", "ingredientes": [{"n": "Chocolate branco nobre", "q": 400, "u": "g"}, {"n": "Creme de leite 20% de gordura", "q": 200, "u": "g"}, {"n": "Limões (raspas e suco)", "q": 4, "u": "un"}, {"n": "Chantilly batido", "q": 200, "u": "ml"}], "nome": "Recheio Trufado de Limão", "obs": "1. Derreta o chocolate branco.\n2. Adicione o creme de leite e faça uma ganache lisa.\n3. Junte as raspas e o suco de limão.\n4. Por último, o chantilly batido, delicadamente.\n5. Geladeira por pelo menos 2 horas antes de usar.", "rend": 700, "tipo": "recheio", "origem": "biblioteca"}, {"id": "uvas", "ingredientes": [{"n": "Uvas sem caroço", "q": 1000, "u": "g"}], "nome": "Uvas sem caroço (recheio)", "obs": "Na forma de 25 cm vão 400 g de uva sem caroço na camada de brigadeiro de Ninho.", "porCamada": 400, "rend": 1000, "tipo": "complemento", "origem": "biblioteca"}];MONT=[{"id": "bombom-morango", "cobertura": {"g": 1000, "id": ""}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Bombom de Morango", "obs": "A apostila não diz qual recheio nem qual cobertura (1 kg, lateral com bico 2D Wilton): escolha nos passos 3 e 4.", "recheios": [{"c": 2, "g": 1000, "id": ""}, {"c": 2, "g": 400, "id": "morangos"}]}, {"id": "choconozes", "cobertura": {"g": 700, "id": "chantilly-chocolate"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Choconozes", "recheios": [{"c": 2, "g": 1000, "id": "choconozes"}]}, {"id": "coco-abacaxi", "cobertura": {"g": 1100, "id": "chantininho"}, "extras": [], "fatias": 14, "forma": {"d": 30, "forma": "retangular", "l": 22}, "nome": "Bolo Creme de Coco com Abacaxi", "obs": "Cada camada: 800 g de creme de coco + 500 g de abacaxi. Decoração com bico 2D Wilton.", "recheios": [{"c": 2, "g": 800, "id": "creme-coco"}, {"c": 2, "g": 500, "id": "abacaxi-calda"}]}, {"id": "ferrero-rocher", "cobertura": {"g": 700, "id": "chantilly-chocolate"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Ferrero Rocher", "obs": "Fatias de 300 a 350 g.", "recheios": [{"c": 2, "g": 1000, "id": "ferrero"}]}, {"id": "limao-amora", "cobertura": null, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Limão com Geleia de Amora", "obs": "Cobertura: cerca de 800 g de merengue suíço (forma de 25 cm). A receita do merengue ainda não está no app.", "recheios": [{"c": 2, "g": 600, "id": "trufado-limao"}, {"c": 2, "g": 400, "id": "geleia-amora"}]}, {"id": "matilda", "calda": {"id": "calda-chocolate", "ml": 100}, "cobertura": {"g": 400, "id": "matilda"}, "extras": [], "fatias": 12, "forma": {"d": 20, "forma": "redonda"}, "massa": "chiffon-chocolate", "nome": "Bolo Matilda", "obs": "Massa chiffon de chocolate cortada em 3 discos.", "recheios": [{"c": 2, "g": 700, "id": "matilda"}]}, {"id": "ninho-morangos", "cobertura": {"g": 700, "id": "chantininho"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Ninho com Morangos", "obs": "A apostila não diz qual recheio: escolha no passo 3.", "recheios": [{"c": 2, "g": 1000, "id": ""}, {"c": 2, "g": 400, "id": "morangos"}]}, {"id": "olho-sogra", "cobertura": {"g": 800, "id": "chantininho"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Olho de Sogra", "obs": "Brigadeiro de doce de leite e ameixa vão na mesma camada.", "recheios": [{"c": 1, "g": 1000, "id": "creme-coco"}, {"c": 1, "g": 600, "id": "brigadeiro-doce-leite"}, {"c": 1, "g": 400, "id": "ameixa-calda"}]}, {"id": "red-velvet", "cobertura": null, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "massa": "red-velvet", "nome": "Bolo Red Velvet", "obs": "Para o drip, aqueça o brigadeiro no micro-ondas até ficar cremoso.", "recheios": [{"c": 2, "g": 600, "id": "brigadeiro-ninho"}, {"c": 2, "g": 400, "id": "geleia-frutas-vermelhas"}]}, {"id": "surpresa-uva", "cobertura": {"g": 800, "id": "chantininho"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Surpresa de Uva", "recheios": [{"c": 1, "g": 1000, "id": "brigadeiro-ninho"}, {"c": 1, "g": 400, "id": "uvas"}, {"c": 1, "g": 1000, "id": "brigadeiro-trufado"}]}, {"id": "trufado-maracuja", "cobertura": {"g": 800, "id": "mousse-maracuja"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo Trufado de Maracujá", "obs": "Coloquei Trufa de Maracujá e Brigadeiro de Ninho nos recheios. Troque se usar outros.", "recheios": [{"c": 1, "g": 1000, "id": "trufa-maracuja"}, {"c": 1, "g": 1000, "id": "brigadeiro-ninho"}]}, {"id": "brigadeiro", "cobertura": {"g": 800, "id": "brigadeiro-trufado"}, "extras": [], "fatias": 14, "forma": {"d": 25, "forma": "redonda"}, "nome": "Bolo de Brigadeiro", "obs": "Coloquei o Brigadeiro Trufado no recheio e na cobertura. Troque se usar outro.", "recheios": [{"c": 2, "g": 1000, "id": "brigadeiro-trufado"}]}];
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+$('bk-save').onclick=()=>{const data=JSON.stringify({app:'medida-certa',versao:1,receitas:MINE.map(m=>({...clean(m),id:m.id})),bolos:BOLOS},null,1);
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='minhas-receitas-medida-certa.json';document.body.appendChild(a);a.click();a.remove();toast('Cópia salva nos seus arquivos')};
+$('bk-load').onclick=()=>$('bk-file').click();
+$('bk-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());const rs=(d.receitas||[]).filter(valid),bs=(d.bolos||[]).filter(b=>b&&b.nome&&b.st);if(!rs.length&&!bs.length)throw 0;const bn=new Set(BOLOS.map(b=>b.id));BOLOS=[...BOLOS,...bs.filter(b=>!bn.has(b.id))];save('cb_bolos',BOLOS);
+  const ids=new Set(MINE.map(m=>m.id));MINE=[...MINE,...rs.filter(r=>!ids.has(r.id)).map(r=>({...r,origem:'minha'}))];save('cb_minhas2',MINE.map(m=>({...clean(m),id:m.id})));refresh();list();render();toast(rs.length+' receita(s) e '+bs.length+' bolo(s) recuperados')}catch(err){toast('Este arquivo não é uma cópia do Medida Certa')}e.target.value=''};
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+tabTable();render();boot();
+}
+</script>
+</body>
+</html>
